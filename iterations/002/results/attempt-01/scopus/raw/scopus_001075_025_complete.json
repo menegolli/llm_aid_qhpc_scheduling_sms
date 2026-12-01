@@ -1,0 +1,3530 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "6256",
+    "opensearch:itemsPerPage": "25",
+    "opensearch:Query": {
+      "@role": "request",
+      "@searchTerms": "(TITLE-ABS-KEY(QPU OR QPUs OR NISQ OR \"quantum classical\" OR \"classical quantum\" OR \"quantum HPC\" OR \"HPC quantum\") OR (TITLE-ABS-KEY(quantum) AND TITLE-ABS-KEY(computer OR computing OR computation OR processor OR accelerator OR hardware OR device OR circuit OR program OR workload OR workflow OR job OR task OR backend OR \"back end\" OR provider OR middleware OR runtime OR cloud OR HPC OR service))) AND (TITLE-ABS-KEY(schedul* OR coschedul* OR orchestrat* OR queu* OR \"execution plan*\" OR \"job submission\" OR \"admission control\" OR \"load balanc*\" OR \"co execution\" OR coexecution OR multiprogramm* OR \"multi programming\" OR \"time sharing\" OR timesharing OR \"resource broker*\") OR TITLE-ABS-KEY((job OR task OR workload OR workflow OR circuit OR resource OR program OR QPU OR QPUs OR \"quantum processor\" OR \"time slot\" OR timeslot OR subcircuit OR kernel) W/4 (manag* OR allocat* OR coallocat* OR \"co allocation\" OR reservat* OR reserve OR reserved OR reserving OR dispatch* OR batch* OR placement OR offload* OR \"distributed execution\")) OR TITLE-ABS-KEY((backend OR \"back end\" OR provider OR QPU OR QPUs OR \"quantum processor\" OR \"quantum processing unit\" OR \"quantum device\" OR \"quantum computer\") W/4 (select OR selects OR selecting OR selected OR selection OR choos* OR choice OR chosen OR assign* OR rank*)))",
+      "@startPage": ""
+    },
+    "cursor": {
+      "@current": "rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABNSUFdAAMMTA1MDQyMTA0MzE1",
+      "@next": "rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABNSUFdAAMMTA1MDQxNTYwNzAy"
+    },
+    "link": [
+      {
+        "@_fa": "true",
+        "@ref": "self",
+        "@href": "https://api.elsevier.com/content/search/scopus?cursor=rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABNSUFdAAMMTA1MDQyMTA0MzE1&count=25&query=%28TITLE-ABS-KEY%28QPU+OR+QPUs+OR+NISQ+OR+%22quantum+classical%22+OR+%22classical+quantum%22+OR+%22quantum+HPC%22+OR+%22HPC+quantum%22%29+OR+%28TITLE-ABS-KEY%28quantum%29+AND+TITLE-ABS-KEY%28computer+OR+computing+OR+computation+OR+processor+OR+accelerator+OR+hardware+OR+device+OR+circuit+OR+program+OR+workload+OR+workflow+OR+job+OR+task+OR+backend+OR+%22back+end%22+OR+provider+OR+middleware+OR+runtime+OR+cloud+OR+HPC+OR+service%29%29%29+AND+%28TITLE-ABS-KEY%28schedul*+OR+coschedul*+OR+orchestrat*+OR+queu*+OR+%22execution+plan*%22+OR+%22job+submission%22+OR+%22admission+control%22+OR+%22load+balanc*%22+OR+%22co+execution%22+OR+coexecution+OR+multiprogramm*+OR+%22multi+programming%22+OR+%22time+sharing%22+OR+timesharing+OR+%22resource+broker*%22%29+OR+TITLE-ABS-KEY%28%28job+OR+task+OR+workload+OR+workflow+OR+circuit+OR+resource+OR+program+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22time+slot%22+OR+timeslot+OR+subcircuit+OR+kernel%29+W%2F4+%28manag*+OR+allocat*+OR+coallocat*+OR+%22co+allocation%22+OR+reservat*+OR+reserve+OR+reserved+OR+reserving+OR+dispatch*+OR+batch*+OR+placement+OR+offload*+OR+%22distributed+execution%22%29%29+OR+TITLE-ABS-KEY%28%28backend+OR+%22back+end%22+OR+provider+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22quantum+processing+unit%22+OR+%22quantum+device%22+OR+%22quantum+computer%22%29+W%2F4+%28select+OR+selects+OR+selecting+OR+selected+OR+selection+OR+choos*+OR+choice+OR+chosen+OR+assign*+OR+rank*%29%29%29&view=COMPLETE&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "first",
+        "@href": "https://api.elsevier.com/content/search/scopus?cursor=*&count=25&query=%28TITLE-ABS-KEY%28QPU+OR+QPUs+OR+NISQ+OR+%22quantum+classical%22+OR+%22classical+quantum%22+OR+%22quantum+HPC%22+OR+%22HPC+quantum%22%29+OR+%28TITLE-ABS-KEY%28quantum%29+AND+TITLE-ABS-KEY%28computer+OR+computing+OR+computation+OR+processor+OR+accelerator+OR+hardware+OR+device+OR+circuit+OR+program+OR+workload+OR+workflow+OR+job+OR+task+OR+backend+OR+%22back+end%22+OR+provider+OR+middleware+OR+runtime+OR+cloud+OR+HPC+OR+service%29%29%29+AND+%28TITLE-ABS-KEY%28schedul*+OR+coschedul*+OR+orchestrat*+OR+queu*+OR+%22execution+plan*%22+OR+%22job+submission%22+OR+%22admission+control%22+OR+%22load+balanc*%22+OR+%22co+execution%22+OR+coexecution+OR+multiprogramm*+OR+%22multi+programming%22+OR+%22time+sharing%22+OR+timesharing+OR+%22resource+broker*%22%29+OR+TITLE-ABS-KEY%28%28job+OR+task+OR+workload+OR+workflow+OR+circuit+OR+resource+OR+program+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22time+slot%22+OR+timeslot+OR+subcircuit+OR+kernel%29+W%2F4+%28manag*+OR+allocat*+OR+coallocat*+OR+%22co+allocation%22+OR+reservat*+OR+reserve+OR+reserved+OR+reserving+OR+dispatch*+OR+batch*+OR+placement+OR+offload*+OR+%22distributed+execution%22%29%29+OR+TITLE-ABS-KEY%28%28backend+OR+%22back+end%22+OR+provider+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22quantum+processing+unit%22+OR+%22quantum+device%22+OR+%22quantum+computer%22%29+W%2F4+%28select+OR+selects+OR+selecting+OR+selected+OR+selection+OR+choos*+OR+choice+OR+chosen+OR+assign*+OR+rank*%29%29%29&view=COMPLETE&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "next",
+        "@href": "https://api.elsevier.com/content/search/scopus?cursor=rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABNSUFdAAMMTA1MDQxNTYwNzAy&count=25&query=%28TITLE-ABS-KEY%28QPU+OR+QPUs+OR+NISQ+OR+%22quantum+classical%22+OR+%22classical+quantum%22+OR+%22quantum+HPC%22+OR+%22HPC+quantum%22%29+OR+%28TITLE-ABS-KEY%28quantum%29+AND+TITLE-ABS-KEY%28computer+OR+computing+OR+computation+OR+processor+OR+accelerator+OR+hardware+OR+device+OR+circuit+OR+program+OR+workload+OR+workflow+OR+job+OR+task+OR+backend+OR+%22back+end%22+OR+provider+OR+middleware+OR+runtime+OR+cloud+OR+HPC+OR+service%29%29%29+AND+%28TITLE-ABS-KEY%28schedul*+OR+coschedul*+OR+orchestrat*+OR+queu*+OR+%22execution+plan*%22+OR+%22job+submission%22+OR+%22admission+control%22+OR+%22load+balanc*%22+OR+%22co+execution%22+OR+coexecution+OR+multiprogramm*+OR+%22multi+programming%22+OR+%22time+sharing%22+OR+timesharing+OR+%22resource+broker*%22%29+OR+TITLE-ABS-KEY%28%28job+OR+task+OR+workload+OR+workflow+OR+circuit+OR+resource+OR+program+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22time+slot%22+OR+timeslot+OR+subcircuit+OR+kernel%29+W%2F4+%28manag*+OR+allocat*+OR+coallocat*+OR+%22co+allocation%22+OR+reservat*+OR+reserve+OR+reserved+OR+reserving+OR+dispatch*+OR+batch*+OR+placement+OR+offload*+OR+%22distributed+execution%22%29%29+OR+TITLE-ABS-KEY%28%28backend+OR+%22back+end%22+OR+provider+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22quantum+processing+unit%22+OR+%22quantum+device%22+OR+%22quantum+computer%22%29+W%2F4+%28select+OR+selects+OR+selecting+OR+selected+OR+selection+OR+choos*+OR+choice+OR+chosen+OR+assign*+OR+rank*%29%29%29&view=COMPLETE&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      }
+    ],
+    "entry": [
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041994485"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041994485?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041994485&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041994485&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041994485",
+        "dc:identifier": "SCOPUS_ID:105041994485",
+        "eid": "2-s2.0-105041994485",
+        "dc:title": "Low-Latency Ising Solvers for Large-Scale MIMO Detection in Next-Generation Communications",
+        "dc:creator": "Seah R.",
+        "prism:publicationName": "IEEE Journal on Emerging and Selected Topics in Circuits and Systems",
+        "prism:issn": "21563357",
+        "prism:eIssn": "21563365",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/JETCAS.2026.3701055",
+        "dc:description": "Massive multiple-input and multiple-output (MIMO) systems are central to next-generation wireless networks, however maximum likelihood (ML) detection becomes computationally prohibitive at large antenna scales. This work investigates low-latency Ising-based MIMO detection using stochastic simulated annealing (SSA) and simulated bifurcation (SB) as high-performance alternatives to conventional detectors. While K-best detection can achieve strong BER performance at the cost of increased complexity, and linear minimum mean square error (LMMSE) detection offers low latency with reduced BER performance, Ising-based detection provides an improved performance-complexity trade-off. We propose new temperature schedules for ballistic SB (bSBG) and SSA, termed bSBG, SSAG, and SSAP, together with a refined hyperparameter selection method for SSA. These enhancements resolve the observable error-floor issue reported in prior Ising-based MIMO detectors, improve scalability to support from 16\u00d716 to 128\u00d7128 MIMO systems, and significantly accelerate convergence. The proposed SSA variants converge 2\u00d7 faster than bSB-based methods, enabling lower-latency operation. In a 128 \u00d7 128 system with 4-QAM, the Ising-based detection outperforms linear MMSE and K-best detection by up to 18 dB and 4 dB, respectively, at BER of 10<sup>-6</sup>. Moreover, SSAP converges twice as fast as bSBG, and both reduce Average Detection Time by up to 95% relative to K-best detection. These results indicate that Ising-based solvers, when equipped with appropriate search dynamics, provide a favorable performance-latency trade-off for large-scale MIMO systems, making them a practical alternative to conventional detection methods.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60002494",
+            "afid": "60002494",
+            "affilname": "Universit\u00e9 McGill",
+            "affiliation-city": "Montreal",
+            "affiliation-country": "Canada"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60021666",
+            "afid": "60021666",
+            "affilname": "Nanjing University of Aeronautics and Astronautics",
+            "affiliation-city": "Nanjing",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58657803700",
+            "authid": "58657803700",
+            "orcid": "0009-0005-2034-8017",
+            "authname": "Seah R.",
+            "surname": "Seah",
+            "given-name": "Ryan",
+            "initials": "R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60002494"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57204513857",
+            "authid": "57204513857",
+            "authname": "Zhang T.",
+            "surname": "Zhang",
+            "given-name": "Tingting",
+            "initials": "T.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60021666"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7201541897",
+            "authid": "7201541897",
+            "orcid": "0000-0002-6226-6037",
+            "authname": "Gross W.J.",
+            "surname": "Gross",
+            "given-name": "Warren J.",
+            "initials": "W.J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60002494"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Integral stochastic computing | Ising machine | MIMO detection | Quantum-inspired solvers | Simulated bifurcation | Stochastic computing",
+        "source-id": "19700201678",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041992978"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041992978?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041992978&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041992978&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041992978",
+        "dc:identifier": "SCOPUS_ID:105041992978",
+        "eid": "2-s2.0-105041992978",
+        "dc:title": "Ultra-Low Logical Depth Fault-Tolerant Quantum Circuit Synthesis via Lattice Surgery",
+        "dc:creator": "Kuo C.T.C.",
+        "prism:publicationName": "Proceedings Design Automation and Test in Europe Date",
+        "prism:issn": "15301591",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783982674117]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.23919/DATE69613.2026.11539371",
+        "dc:description": "We present FTQCS, a ZX-calculus-based fault-tolerant circuit synthesis framework that compiles quantum circuits into lattice-surgery schedules for surface-code execution. FTQCS uses global ZX rewrites to optimize circuits, align them with merge/split primitives, and generate space-aware layouts. For Clifford circuits, it automates constant logical-depth synthesis; for Clifford+T, it extends this strategy to efficiently incorporate non-Clifford resources. The framework reduces the asymptotic space-time costs to O(n<sup>2</sup>), improving upon the O(n<sup>3</sup>) complexity of prior approaches and delivering substantial practical improvements. The experimental results show that FTQCS achieves near-constant logical-depth, speeds up execution by over 148\u00d7, and cuts space-time cost up to 16.6\u00d7 on benchmark circuits. Implemented as an extension of Qsyn, FTQCS provides a scalable, verifiable path from high-level circuits to resource-efficient lattice-surgery schedules.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60005429",
+            "afid": "60005429",
+            "affilname": "National Taiwan University",
+            "affiliation-city": "Taipei",
+            "affiliation-country": "Taiwan"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60693137100",
+            "authid": "60693137100",
+            "authname": "Kuo C.T.C.",
+            "surname": "Kuo",
+            "given-name": "Chien Tung Cherie",
+            "initials": "C.T.C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60005429"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58975824300",
+            "authid": "58975824300",
+            "authname": "Tsai C.E.",
+            "surname": "Tsai",
+            "given-name": "Cheng En",
+            "initials": "C.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60005429"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/37058279500",
+            "authid": "37058279500",
+            "authname": "Huang C.Y.R.",
+            "surname": "Huang",
+            "given-name": "Chung Yang Ric",
+            "initials": "C.Y.R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60005429"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "fault tolerance | lattice surgery | quantum circuit synthesis | quantum design automation | ZX-calculus",
+        "source-id": "5400152603",
+        "fund-acr": "NSTC",
+        "fund-no": "NSTC 114-2119-M-002-020",
+        "fund-sponsor": "National Science and Technology Council",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041984619"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041984619?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041984619&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041984619&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041984619",
+        "dc:identifier": "SCOPUS_ID:105041984619",
+        "eid": "2-s2.0-105041984619",
+        "dc:title": "Scalable Quantum Message Passing Graph Neural Networks for Next-Generation Wireless Communications: Architectures, Use Cases, and Future Directions",
+        "dc:creator": "Giang L.T.",
+        "prism:publicationName": "IEEE Network",
+        "prism:issn": "08908044",
+        "prism:eIssn": "1558156X",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/MNET.2026.3696432",
+        "dc:description": "Graph Neural Networks (GNNs) are eminently suitable for wireless resource management, thanks to their scalability, but they still face computational challenges in large-scale, dense networks on classical computers. The integration of quantum computing with GNNs offers a promising pathway for enhancing computational efficiency, because they may reduce the model complexity. This is achieved by leveraging the quantum advantages of parameterized quantum circuits (PQCs), while retaining the expressive power of GNNs. However, existing pure quantum message passing models remain constrained by the limited number of qubits, hence limiting the scalability of their application to wireless systems. As a remedy, we conceive a Scalable Quantum Message Passing Graph Neural Network (SQM-GNN) relying on a quantum message passing architecture. To address the aforementioned scalability issue, we decompose the graph into subgraphs and apply a shared PQC to each local subgraph. Importantly, the model incorporates both node and edge features, facilitating the full representation of the underlying wireless graph structure. We demonstrate the efficiency of SQM-GNN on a device-to-device (D2D) power control task, where it outperforms both classical GNNs and heuristic baselines. These results highlight SQM-GNN as a promising direction for future wireless network optimization.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60025225",
+            "afid": "60025225",
+            "affilname": "University of Southampton",
+            "affiliation-city": "Southampton",
+            "affiliation-country": "United Kingdom"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60008783",
+            "afid": "60008783",
+            "affilname": "Pusan National University",
+            "affiliation-city": "Busan",
+            "affiliation-country": "South Korea"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60071354",
+            "afid": "60071354",
+            "affilname": "Hanoi University of Science and Technology",
+            "affiliation-city": "Hanoi",
+            "affiliation-country": "Viet Nam"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60112782",
+            "afid": "60112782",
+            "affilname": "Phenikaa University",
+            "affiliation-city": "Hanoi",
+            "affiliation-country": "Viet Nam"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "5"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59396562100",
+            "authid": "59396562100",
+            "orcid": "0009-0001-3047-7243",
+            "authname": "Giang L.T.",
+            "surname": "Giang",
+            "given-name": "Le Tung",
+            "initials": "L.T.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60008783"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59396562200",
+            "authid": "59396562200",
+            "orcid": "0000-0002-1945-8658",
+            "authname": "Tung N.X.",
+            "surname": "Tung",
+            "given-name": "Nguyen Xuan",
+            "initials": "N.X.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60008783"
+              },
+              {
+                "@_fa": "true",
+                "$": "60112782"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57190579618",
+            "authid": "57190579618",
+            "orcid": "0000-0002-5675-8414",
+            "authname": "Chien T.V.",
+            "surname": "Chien",
+            "given-name": "Trinh Van",
+            "initials": "T.V.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60071354"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/36043733600",
+            "authid": "36043733600",
+            "orcid": "0000-0002-2636-5214",
+            "authname": "Hanzo L.",
+            "surname": "Hanzo",
+            "given-name": "Lajos",
+            "initials": "L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025225"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/55662845400",
+            "authid": "55662845400",
+            "orcid": "0000-0001-8398-564X",
+            "authname": "Hwang W.J.",
+            "surname": "Hwang",
+            "given-name": "Won Joo",
+            "initials": "W.J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60008783"
+              }
+            ]
+          }
+        ],
+        "source-id": "27239",
+        "fund-acr": "NRF",
+        "fund-no": "IITP-2025-RS-2023-00260098",
+        "fund-sponsor": "National Research Foundation of Korea",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041975262"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041975262?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041975262&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041975262&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041975262",
+        "dc:identifier": "SCOPUS_ID:105041975262",
+        "eid": "2-s2.0-105041975262",
+        "dc:title": "MARS: A General GPU Optimization Framework for Merkle-Tree-Enabled Cryptography",
+        "dc:creator": "Zhou Y.",
+        "prism:publicationName": "Proceedings Design Automation and Test in Europe Date",
+        "prism:issn": "15301591",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783982674117]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.23919/DATE69613.2026.11539292",
+        "dc:description": "Merkle trees underpin diverse cryptographic systems, from hash-based signatures (e.g., LMS, XMSS) to blockchain (e.g., Bitcoin, Ethereum), post-quantum cryptography (e.g., SPHINCS<sup>+</sup>), and zero-knowledge protocols. Their strength lies in providing efficient verification with compact authentication paths, making them a fundamental primitive in modern cryptographic systems. Existing acceleration of Merkle trees primarily focuses on assigning parallel processing units (e.g., PEs or CUDA cores) to leaf nodes. However, due to the inherent reduction structure, the number of active computations decreases by half at each upper level, leading to progressively lower hardware utilization, especially for trees with greater depth. Furthermore, existing resource allocation strategies for Merkle tree computations rely on heuristic theoretical approximations, which tend to converge to suboptimal configurations. To address these challenges, we propose MARS, a general GPU-based optimization framework<sup>1</sup>, and use the Merkle tree-intensive FORS (Forest of Random Subset) component in SPHINCS<sup>+</sup> as a representative case study. MARS leverages the fixed parameters of FORS as guidance to increase the computational load of individual warps, accelerates the tree-reduction process by minimizing shared memory usage and utilizing registers more effectively, and finally, inspired by automated tuning, applies profiling-guided parallel optimization across multiple Merkle trees to achieve architecture-portable configurations. Compared to the latest GPU-optimized FORS signature generation on RTX4090, MARS achieves signature generation throughput improvements of 2.52\u00d7, 2.39\u00d7 and 2.33\u00d7 under three different f-parameter sets.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60154066",
+            "afid": "60154066",
+            "affilname": "School of Engineering",
+            "affiliation-city": "Merced",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59934119800",
+            "authid": "59934119800",
+            "authname": "Zhou Y.",
+            "surname": "Zhou",
+            "given-name": "Yaoyun",
+            "initials": "Y.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60154066"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59349063700",
+            "authid": "59349063700",
+            "authname": "Wang Q.",
+            "surname": "Wang",
+            "given-name": "Qian",
+            "initials": "Q.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60154066"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Auto Tuning | GPU | Merkle Tree | Post-quantum cryptography | SPHINCS+",
+        "source-id": "5400152603",
+        "fund-acr": "NSF",
+        "fund-no": "2530705",
+        "fund-sponsor": "National Science Foundation",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041956820"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041956820?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041956820&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041956820&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041956820",
+        "dc:identifier": "SCOPUS_ID:105041956820",
+        "eid": "2-s2.0-105041956820",
+        "dc:title": "SurgeQ: A Hybrid Framework for Ultra-Fast Quantum Processor Design and Crosstalk-Aware Circuit Execution",
+        "dc:creator": "Chen X.",
+        "prism:publicationName": "Proceedings Design Automation and Test in Europe Date",
+        "prism:issn": "15301591",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783982674117]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.23919/DATE69613.2026.11539678",
+        "dc:description": "Executing quantum circuits on superconducting platforms requires balancing the trade-off between gate errors and crosstalk. To address this, we introduce SurgeQ, a hardware-software co-design strategy consisting of a design phase and an execution phase, to achieve accelerated circuit execution and improve overall program fidelity. SurgeQ employs coupling-strengthened, faster two-qubit gates while mitigating their increased crosstalk through a tailored scheduling strategy. With detailed consideration of composite noise models, we establish a systematic evaluation pipeline to identify the optimal coupling strength. Evaluations on a comprehensive suite of real-world benchmarks show that SurgeQ generally achieves higher fidelity than up-to-date baselines, and remains effective in combating exponential fidelity decay, achieving up to a million-fold improvement in large-scale circuits.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60025278",
+            "afid": "60025278",
+            "affilname": "Tsinghua University",
+            "affiliation-city": "Beijing",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60019118",
+            "afid": "60019118",
+            "affilname": "University of Science and Technology of China",
+            "affiliation-city": "Hefei",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60008928",
+            "afid": "60008928",
+            "affilname": "The Hong Kong Polytechnic University",
+            "affiliation-city": "Hong Kong",
+            "affiliation-country": "Hong Kong"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60008592",
+            "afid": "60008592",
+            "affilname": "Hong Kong University of Science and Technology",
+            "affiliation-city": "Hong Kong",
+            "affiliation-country": "Hong Kong"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/129184411",
+            "afid": "129184411",
+            "affilname": "Zhongguancun Laboratory",
+            "affiliation-city": "Beijing",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "7"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60339063400",
+            "authid": "60339063400",
+            "authname": "Chen X.",
+            "surname": "Chen",
+            "given-name": "Xinxuan",
+            "initials": "X.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60019118"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60338688100",
+            "authid": "60338688100",
+            "authname": "Zhu H.",
+            "surname": "Zhu",
+            "given-name": "Hongxiang",
+            "initials": "H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60019118"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59777594500",
+            "authid": "59777594500",
+            "authname": "Yang Z.",
+            "surname": "Yang",
+            "given-name": "Zhaohui",
+            "initials": "Z.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60008592"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57192430486",
+            "authid": "57192430486",
+            "authname": "Su Z.",
+            "surname": "Su",
+            "given-name": "Zhaofeng",
+            "initials": "Z.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60019118"
+              },
+              {
+                "@_fa": "true",
+                "$": "60008928"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/55717677400",
+            "authid": "55717677400",
+            "authname": "Chen J.",
+            "surname": "Chen",
+            "given-name": "Jianxin",
+            "initials": "J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025278"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "6",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57219591172",
+            "authid": "57219591172",
+            "authname": "Wu F.",
+            "surname": "Wu",
+            "given-name": "Feng",
+            "initials": "F.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "129184411"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "7",
+            "author-url": "https://api.elsevier.com/content/author/author_id/36641109100",
+            "authid": "36641109100",
+            "authname": "Zhao H.",
+            "surname": "Zhao",
+            "given-name": "Huihai",
+            "initials": "H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "129184411"
+              }
+            ]
+          }
+        ],
+        "source-id": "5400152603",
+        "fund-no": "2021ZD0302901",
+        "fund-sponsor": "National Science and Technology Major Project",
+        "openaccess": "2",
+        "openaccessFlag": false,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041948909"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041948909?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041948909&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041948909&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041948909",
+        "dc:identifier": "SCOPUS_ID:105041948909",
+        "eid": "2-s2.0-105041948909",
+        "dc:title": "ML-DSA-OSH: An Efficient, Open-Source Hardware Implementation of ML-DSA",
+        "dc:creator": "Norga Q.",
+        "prism:publicationName": "Proceedings Design Automation and Test in Europe Date",
+        "prism:issn": "15301591",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783982674117]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.23919/DATE69613.2026.11539720",
+        "dc:description": "ML-DSA is a post-quantum lattice-based digital signature algorithm (DSA) that the National Institute of Standards and Technology (NIST) recently standardized as FIPS 204. Remarkably, there are only a handful of published hardware designs and no open-source hardware implementations of complete ML-DSA. In this work, we present an efficient open-source hardware (OSH) design of ML-DSA, based on a Dilithium implementation by Beckwith et al. (FPT 2021). We also discuss the required modifications for migrating existing CRYSTALS-Dilithium implementations to match FIPS 204. Through optimized instruction scheduling in the ML-DSA rejection loop, which enables the pre-computation of critical variables, the average signing latency is improved by 16-36%.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60025063",
+            "afid": "60025063",
+            "affilname": "KU Leuven",
+            "affiliation-city": "Leuven",
+            "affiliation-country": "Belgium"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59358281500",
+            "authid": "59358281500",
+            "authname": "Norga Q.",
+            "surname": "Norga",
+            "given-name": "Quinten",
+            "initials": "Q.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025063"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57321526300",
+            "authid": "57321526300",
+            "authname": "Kundu S.",
+            "surname": "Kundu",
+            "given-name": "Suparna",
+            "initials": "S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025063"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/16048506000",
+            "authid": "16048506000",
+            "authname": "Verbauwhede I.",
+            "surname": "Verbauwhede",
+            "given-name": "Ingrid",
+            "initials": "I.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025063"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "FPGA | ML-DSA | Open-Source Hardware | PQC",
+        "source-id": "5400152603",
+        "fund-no": "101020005",
+        "fund-sponsor": "Intel Corporation",
+        "openaccess": "2",
+        "openaccessFlag": false,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041920569"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041920569?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041920569&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041920569&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041920569",
+        "dc:identifier": "SCOPUS_ID:105041920569",
+        "eid": "2-s2.0-105041920569",
+        "dc:title": "Optimal Compilation of Syndrome Extraction Circuits for General Quantum LDPC Codes",
+        "dc:creator": "Zhang K.",
+        "prism:publicationName": "Proceedings Design Automation and Test in Europe Date",
+        "prism:issn": "15301591",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9783982674117]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.23919/DATE69613.2026.11539585",
+        "dc:description": "Quantum error correcting codes (QECC) are essential for constructing large-scale quantum computers that deliver faithful results. As strong competitors to the conventional surface code, quantum low-density parity-check (qLDPC) codes are emerging rapidly: they offer high encoding rates while maintaining reasonable physical-qubit connectivity requirements. Despite the existence of numerous code constructions, a notable gap persists between these designs - some of which remain purely theoretical - and their circuit-level deployment.In this work, we propose Auto-Stabilizer-Check (ASC), a universal compilation framework that generates depth-optimal syndrome extraction circuits for arbitrary qLDPC codes. ASC leverages the sparsity of parity-check matrices and exploits the commutativity of X and Z stabilizer measurement subroutines to search for optimal compilation schemes. By iteratively invoking an SMT solver, ASC returns a depth-optimal solution if a satisfying assignment is found, and a near-optimal solution in cases of solver timeouts. Notably, ASC provides the first definitive answer to one of IBM's open problems: for all instances of bivariate bicycle (BB) code reported in their work, our compiler certifies that no depth-6 syndrome extraction circuit exists.Furthermore, by integrating ASC with an end-to-end evaluation framework - one that assesses different compilation settings under a circuit-level noise model - ASC reduces circuit depth by approximately 50% and achieves an average 7x-8x suppression of the logical error rate for general qLDPC codes, compared with as-soon-as-possible (ASAP) and coloration-based scheduling. ASC thus substantially reduces manual design overhead and demonstrates its strong potential to serve as a key component in accelerating hardware deployment of qLDPC codes.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60025278",
+            "afid": "60025278",
+            "affilname": "Tsinghua University",
+            "affiliation-city": "Beijing",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60008592",
+            "afid": "60008592",
+            "affilname": "Hong Kong University of Science and Technology",
+            "affiliation-city": "Hong Kong",
+            "affiliation-country": "Hong Kong"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60025256",
+            "afid": "60025256",
+            "affilname": "Institute of Software Chinese Academy of Sciences",
+            "affiliation-city": "Beijing",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/123045502",
+            "afid": "123045502",
+            "affilname": "Pengcheng Laboratory",
+            "affiliation-city": "Shenzhen",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "7"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58663521000",
+            "authid": "58663521000",
+            "authname": "Zhang K.",
+            "surname": "Zhang",
+            "given-name": "Kai",
+            "initials": "K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025278"
+              },
+              {
+                "@_fa": "true",
+                "$": "123045502"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59338679700",
+            "authid": "59338679700",
+            "authname": "Gao D.",
+            "surname": "Gao",
+            "given-name": "Dingchao",
+            "initials": "D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025256"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59777594500",
+            "authid": "59777594500",
+            "authname": "Yang Z.",
+            "surname": "Yang",
+            "given-name": "Zhaohui",
+            "initials": "Z.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60008592"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60119272700",
+            "authid": "60119272700",
+            "authname": "Zhou R.",
+            "surname": "Zhou",
+            "given-name": "Runshi",
+            "initials": "R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025278"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60433053300",
+            "authid": "60433053300",
+            "authname": "Liu F.",
+            "surname": "Liu",
+            "given-name": "Fangming",
+            "initials": "F.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "123045502"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "6",
+            "author-url": "https://api.elsevier.com/content/author/author_id/8220183800",
+            "authid": "8220183800",
+            "authname": "Ji Z.",
+            "surname": "Ji",
+            "given-name": "Zhengfeng",
+            "initials": "Z.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025278"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "7",
+            "author-url": "https://api.elsevier.com/content/author/author_id/55717677400",
+            "authid": "55717677400",
+            "authname": "Chen J.",
+            "surname": "Chen",
+            "given-name": "Jianxin",
+            "initials": "J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025278"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "quantum computing | quantum error correction",
+        "source-id": "5400152603",
+        "fund-acr": "NKPs",
+        "fund-no": "2023YFA1009403",
+        "fund-sponsor": "National Key Research and Development Program of China",
+        "openaccess": "2",
+        "openaccessFlag": false,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041867728"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041867728?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041867728&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041867728&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041867728",
+        "dc:identifier": "SCOPUS_ID:105041867728",
+        "eid": "2-s2.0-105041867728",
+        "dc:title": "Flexible Queue Scheduling: A Context Switching-Aware CPU Scheduling Algorithm",
+        "dc:creator": "Bhandari A.N.",
+        "prism:publicationName": "Proceedings 3rd International Conference on Networking and Communications Icnwc 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798319542984]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ICNWC68145.2026.11518446",
+        "dc:description": "The availability of studies discussing context switching as a metric of great importance in process scheduling algorithms is minimal. The study revolves around the analysis of classic scheduling algorithms when context-switching cost is considered. The focus of the analysis is to understand the behaviour of scheduling algorithms in multi-processor systems when quanta time and context switching costs are varied. A new algorithm, Flexible Queue Scheduling, has been introduced, and its performance is analysed in contrast to Multi Level Queue and Multi-Level Feedback Queue. The research gives new insight into the efficiency of the pre-existing scheduling algorithms. From the analysis we can observe that not all algorithms are equal and some perform exceptionally well when we do not consider the cost of context switching but are inefficient when we do consider the aforementioned metric. The proposed algorithm FQS performs better than MLQ and MLFQ for the given dataset when context- switching cost is considered. When considering context switching costs, the algorithms which do not have too many context switches performs better.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60106090",
+            "afid": "60106090",
+            "affilname": "Vellore Institute of Technology, Chennai",
+            "affiliation-city": "Chennai",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60646313600",
+            "authid": "60646313600",
+            "authname": "Bhandari A.N.",
+            "surname": "Bhandari",
+            "given-name": "Aditya Narayan",
+            "initials": "A.N.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60106090"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60692441300",
+            "authid": "60692441300",
+            "authname": "Tarun C.",
+            "surname": "Tarun",
+            "given-name": "Chebolu",
+            "initials": "C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60106090"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/55578042000",
+            "authid": "55578042000",
+            "orcid": "0000-0001-8621-5800",
+            "authname": "Sivagami M.",
+            "surname": "Sivagami",
+            "given-name": "M.",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60106090"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "FLexible Queue Scheduling(FQS) | multi-level feedback queue (MLFQ) | multi-level queue (MLQ) | Multiprocessor system | Queue Scheduling",
+        "source-id": "21101449659",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041859586"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041859586?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041859586&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041859586&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041859586",
+        "dc:identifier": "SCOPUS_ID:105041859586",
+        "eid": "2-s2.0-105041859586",
+        "dc:title": "EXPLORING THE QUANTUM SUPPORT VECTOR REGRESSION FOR FORECASTING THE RIVER WATER DISCHARGE: A CASE STUDY",
+        "dc:creator": "Liu Z.",
+        "prism:publicationName": "Romanian Journal of Physics",
+        "prism:issn": "1221146X",
+        "prism:volume": "71",
+        "prism:issueIdentifier": "5-6",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.59277/RomJPhys.2026.71.803",
+        "dc:description": "The objective of this study is to assess the effectiveness of Quantum Support Vector Regression in one-day-ahead river discharge forecasting, a critical task for water resources management and flood risk mitigation. By comparing its predictive performance with classical Support Vector Regression, the study examines whether quantum-enhanced learning techniques can better represent the complex, nonlinear behavior of river flow processes.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60105111",
+            "afid": "60105111",
+            "affilname": "China University of Petroleum (East China)",
+            "affiliation-city": "Qingdao",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60023654",
+            "afid": "60023654",
+            "affilname": "Universitatea Transilvania din Bra\u0219ov",
+            "affiliation-city": "Brasov",
+            "affiliation-country": "Romania"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58483287100",
+            "authid": "58483287100",
+            "authname": "Liu Z.",
+            "surname": "Liu",
+            "given-name": "Zhen",
+            "initials": "Z.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105111"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/55943374000",
+            "authid": "55943374000",
+            "authname": "B\u0103rbulescu A.",
+            "surname": "B\u0103rbulescu",
+            "given-name": "Alina",
+            "initials": "A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60023654"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "goodness of fit | Quantum Support Vector Regression (QSVR) | Residual | River discharge | Support Vector Regression (SVR)",
+        "article-number": "803",
+        "source-id": "11500153309",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041825491"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041825491?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041825491&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041825491&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041825491",
+        "dc:identifier": "SCOPUS_ID:105041825491",
+        "eid": "2-s2.0-105041825491",
+        "dc:title": "A Hybrid Approach Combining Quantum and Neuromorphic Computing for Live City Traffic Management",
+        "dc:creator": "Swain S.S.",
+        "prism:publicationName": "Proceedings 3rd International Conference on Networking and Communications Icnwc 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798319542984]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ICNWC68145.2026.11518477",
+        "dc:description": "Even when traffic shifts, signals change just quick enough to keep cars rolling through downtown lanes. Things change fast. Old methods lag behind. Slow reactions make them weak. Speed leaves tradition behind. Fast moves break old habits. Quick changes ignore past rules. Outdated approaches fail when pace increases dealing with constant shifts in schedule. QNF fixes it - fast putting pieces together while merging separate actions simultaneously. Movement stirs awake brain-like networks - switched on solely during engines hum to life, sitting still but awake. Voltage slips downward when they wait resting, it uses less than a single watt. Near silence, the chips run just above idle creations like Intel Loihi [1], running light on need. Today yet after that, how things link shifts. Still, picks must match the moment - nothing more a faint replay fades within slow-moving delays. Roads start to when things jam up, attention fades into a shift - guided suddenly by quantum ideas. A different path appears without warning. This change moves quietly beneath the surface faster light patterns found by Grover\u2019s method [2] - just \u221aN tries needed. Connecting neural-style detectors through quantum cores is a pathway where pulses reshape qubit states, every few seconds, chances shift close to crowded areas. During tests, keep falling nearly a third, ups stumbled as electricity needs slipped. Almost all of the area showed changes when tested on a city layout compared to usual methods. Around 320 watts get used by DRL systems when running on edge devices [3]. This framework is still just an idea for now - bringing it into real use would take more steps than expected. What stands in the way isn\u2019t effort, but timing. Testing comes next, though only under strict conditions. Progress waits on results, not plans. So far, nothing has moved past early checks. So far, actual hardware based on quantum principles remains unrealized..",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60105126",
+            "afid": "60105126",
+            "affilname": "Dayananda Sagar University",
+            "affiliation-city": "Bengaluru",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "6"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60691871700",
+            "authid": "60691871700",
+            "authname": "Swain S.S.",
+            "surname": "Swain",
+            "given-name": "Shramit Sarupya",
+            "initials": "S.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105126"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/56601645600",
+            "authid": "56601645600",
+            "authname": "Sekaran R.",
+            "surname": "Sekaran",
+            "given-name": "Ramesh",
+            "initials": "R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105126"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57226383796",
+            "authid": "57226383796",
+            "authname": "Girisha G.S.",
+            "surname": "Girisha",
+            "given-name": "G. S.",
+            "initials": "G.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105126"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57188996792",
+            "authid": "57188996792",
+            "authname": "Jeeva S.",
+            "surname": "Jeeva",
+            "given-name": "S.",
+            "initials": "S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105126"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57222055738",
+            "authid": "57222055738",
+            "authname": "Vengatesan K.",
+            "surname": "Vengatesan",
+            "given-name": "K.",
+            "initials": "K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105126"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "6",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60622023700",
+            "authid": "60622023700",
+            "authname": "Nagu B.",
+            "surname": "Nagu",
+            "given-name": "Bharathiraja",
+            "initials": "B.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105126"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Grover\u2019s Algorithm | Hybrid Quantum-Classical Systems | Neuromorphic Computing | Quantum Computing | Smart City Infrastructure | Spiking Neural Networks | Traffic Signal Control",
+        "source-id": "21101449659",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041811208"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041811208?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041811208&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041811208&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041811208",
+        "dc:identifier": "SCOPUS_ID:105041811208",
+        "eid": "2-s2.0-105041811208",
+        "dc:title": "DisassemblyResearch on Disassembly Scheduling Optimization Based on Quantum Annealing in Intelligent Manufacturing Environment",
+        "dc:creator": "Zhang Y.",
+        "prism:publicationName": "2026 7th International Conference on Mechatronics Technology and Intelligent Manufacturing Icmtim 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331561789]"
+          }
+        ],
+        "prism:pageRange": "92-96",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ICMTIM69588.2026.11526662",
+        "dc:description": "Addressing the challenges of multi-device collaboration, significant dynamic disturbances, and poor optimization performance of traditional algorithms in disassembly scheduling within intelligent manufacturing environments, this paper constructs a multi-objective optimization model integrating total project duration, equipment energy consumption, and load balancing. A weighted approach is employed to handle the coupling of objectives. Constraints are set based on the actual scenario, and the quantum annealing algorithm is simplified and adapted. A dynamic adaptive quantum annealing algorithm (DAQA) is designed based on the traditional quantum annealing algorithm, incorporating three mechanisms: dynamic neighborhood generation, adaptive cooling schedule, and dynamic disturbance compensation. This addresses the bottlenecks of slow convergence, susceptibility to local optima, and weak anti-disturbance capability of traditional algorithms. Comparative experiments are conducted using three datasets of different sizes, comparing DAQA with traditional quantum annealing, genetic algorithms, and particle swarm optimization. The results show that DAQA outperforms the compared algorithms in terms of solution accuracy, convergence speed, runtime, robustness, and energy consumption optimization. It can effectively adapt to the dynamic disassembly scenario in intelligent manufacturing, improving scheduling efficiency and resource utilization. Note that the algorithm is currently validated on a classical hardware-based D-Wave simulation platform, and its performance on actual quantum annealers with inherent noise and limited connectivity will be verified in subsequent hardware experiments.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60003144",
+            "afid": "60003144",
+            "affilname": "Dalian Jiaotong University",
+            "affiliation-city": "Dalian",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60692458500",
+            "authid": "60692458500",
+            "authname": "Zhang Y.",
+            "surname": "Zhang",
+            "given-name": "Yupeng",
+            "initials": "Y.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60003144"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/56789630700",
+            "authid": "56789630700",
+            "authname": "Cong L.",
+            "surname": "Cong",
+            "given-name": "Liang",
+            "initials": "L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60003144"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "disassembly scheduling | dynamic adaptive quantum annealing algorithm (DAQA) | Intelligent manufacturing | multi-objective optimization | quantum annealing",
+        "source-id": "21101449658",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041767665"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041767665?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041767665&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041767665&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041767665",
+        "dc:identifier": "SCOPUS_ID:105041767665",
+        "eid": "2-s2.0-105041767665",
+        "dc:title": "Design and Implementation of a Multichannel Current Bias Power Supply for Programmable Josephson Voltage Standard",
+        "dc:creator": "Ding M.",
+        "prism:publicationName": "Journal of Physics Conference Series",
+        "prism:issn": "17426588",
+        "prism:eIssn": "17426596",
+        "prism:volume": "3198",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1088/1742-6596/3198/1/012064",
+        "dc:description": "The Programmable Josephson Voltage Standard (PJVS) is a benchmark device based on the Josephson effect, and capable of outputting a series of high-precision DC or stepped sinusoidal voltages on demand. Combined with differential sampling techniques, the PJVS holds broad application prospects in the field of precision voltage measurement. The bias power supply is a core component of the PJVS. By controlling the magnitudes of bias currents across each segment of the Josephson junction array, the state of the Shapiro steps of each segment is regulated independently. This ultimately combines to output a programmable, precise quantum voltage. A current-type bias power supply scheme for the PJVS system is proposed, based on the negative feedback principle, and the hardware circuitry for a multi-channel current bias power supply is developed. To enhance the transient and steady-state performance of the current bias power supply, this study employs high-speed bipolar digital-to-analogue converters and high-bandwidth negative feedback loop technology to develop an independently programmable multi-channel low-noise current bias power supply. To address the issue of hardware interface resource allocation for a multi-channel current bias power supply, the hardware circuit employs an SPI communication wiring multiplexing strategy. To address the challenge of synchronizing multiple channels. The software program utilizes an interactive approach between the write and refresh modules to control DAC outputs. This achieves a hybrid mechanism combining parallel and serial multi-channel control. Stability testing for a 10 \u03c9 load yields an average short-term stability of 400 nA / min. The multi-channel current bias power supply fulfils the experimental specifications of the PJVS system.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60025761",
+            "afid": "60025761",
+            "affilname": "Huazhong University of Science and Technology",
+            "affiliation-city": "Wuhan",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60016518",
+            "afid": "60016518",
+            "affilname": "China Electric Power Research Institute",
+            "affiliation-city": "Beijing",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "4"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60579321400",
+            "authid": "60579321400",
+            "authname": "Ding M.",
+            "surname": "Ding",
+            "given-name": "Ming",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025761"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/56401260600",
+            "authid": "56401260600",
+            "authname": "Li D.",
+            "surname": "Li",
+            "given-name": "Dong",
+            "initials": "D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025761"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57223092640",
+            "authid": "57223092640",
+            "authname": "Xu Q.",
+            "surname": "Xu",
+            "given-name": "Qiuyu",
+            "initials": "Q.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60025761"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57216432033",
+            "authid": "57216432033",
+            "authname": "Nie Q.",
+            "surname": "Nie",
+            "given-name": "Qi",
+            "initials": "Q.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60016518"
+              }
+            ]
+          }
+        ],
+        "article-number": "012064",
+        "source-id": "130053",
+        "fund-acr": "HUST",
+        "fund-no": "5700-202355839A-4-3-WL",
+        "fund-sponsor": "Huazhong University of Science and Technology",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041741366"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041741366?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041741366&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041741366&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041741366",
+        "dc:identifier": "SCOPUS_ID:105041741366",
+        "eid": "2-s2.0-105041741366",
+        "dc:title": "Quantum Equally Spread Current Execution Load Algorithm for Edge-Cloud Environment",
+        "dc:creator": "Lahande P.V.",
+        "prism:publicationName": "Proceedings of the 2026 International Conference on Intelligent and Innovative Technologies in Computing Electrical and Electronics Iitcee 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331577469]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/IITCEE67948.2026.11394130",
+        "dc:description": "Purpose: This research work includes enhancing the existing Equally Spread Current Execution Load (ESCEL) - Load Balancing (LB) algorithm by embedding it with the Quantum (Q) computing working mechanism to design the Q-ESCEL LB algorithm for the Edge-Cloud Environments. Performance Parameters: The proposed Q-ECEL is evaluated with the existing ESCEL, considering the response time parameter, measured in seconds (s). Statistical measures, including response time difference \u0394 (s), response time percentage \u0394 (%), and ratio of Q-ESCEL with the existing ESCEL algorithm, are also used for comparison. Experiment: EdgeCloudSim environment is utilized to experiment with scheduling jobs with Q-ESCEL and ESCEL, which worked alongside broker algorithms including Nearest Data Center (NDC), Reduced Latency (RL), and Reconfigure Dynamically (RD). Results: The Q-ESCEL provided improved \u0394 (s), \u0394 (%), and ratio of 37.72s, 7.94%, and 0.9206 concerning the NDC broker algorithm. Further, the proposed LB algorithm provided \u0394 (s), \u0394 (%), and the ratio of 31.56s, 6.63%, and 0.9337 concerning the RL broker algorithm. Lastly, the proposed algorithm also provided \u0394 (s), \u0394 (%), and the ratio of 50.13s, 9.67%, and 0.9033 concerning the RD broker algorithm. Conclusion: The application of QC principles embedded with the ESCEL to design and implement the Q-ESCEL LB algorithm provided fruitful improvements with the response time performance parameter. Future Work: The proposed Q-ESCEL LB algorithm is planned to be applied in other environments with neural networks to achieve further optimal results.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60282915",
+            "afid": "60282915",
+            "affilname": "DES, Pune University",
+            "affiliation-city": "Pune",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57216437463",
+            "authid": "57216437463",
+            "authname": "Lahande P.V.",
+            "surname": "Lahande",
+            "given-name": "Prathamesh Vijay",
+            "initials": "P.V.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60282915"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "broker-algorithm | load-balancing | Q-ESCEL | quantum-computing | time",
+        "source-id": "21101439207",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041739867"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041739867?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041739867&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041739867&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041739867",
+        "dc:identifier": "SCOPUS_ID:105041739867",
+        "eid": "2-s2.0-105041739867",
+        "dc:title": "Integrating artificial intelligence and machine learning VM allocation in the chemical industry using heterocyclic chemistry \u2013 A narrative mini-review",
+        "dc:creator": "Ankit ",
+        "prism:publicationName": "Indian Journal of Heterocyclic Chemistry",
+        "prism:issn": "09711627",
+        "prism:eIssn": "24564311",
+        "prism:volume": "36",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "161-169",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "January 2026",
+        "prism:doi": "10.59467/IJHC.2026.36.161",
+        "dc:description": "The chemical industry is rapidly transitioning toward cloud-enabled and high-performance computational infrastructures to support large-scale simulations, molecular modeling, reaction optimization, and data-intensive research. Efficient virtual machine (VM) allocation has become essential for improving throughput, scalability, cost-efficiency, and energy utilization for quantum chemical calculations, molecular docking, and virtual screening involving heterocyclic libraries. This narrative review examines the integration of artificial intelligence (AI) and machine learning (ML) techniques in VM allocation within chemical industry settings, with particular emphasis on heterocyclic compound research and computational chemistry applications. Drawing upon numerous documented applications of VM-based cloud deployment in chemical and materials science workflows, the review synthesizes current advances in AI-driven scheduling algorithms, predictive resource provisioning, reinforcement learning-based allocation models, intelligent load balancing, and adaptive auto-scaling strategies. It further discusses how ML-enhanced VM orchestration supports computational tasks in heterocyclic chemistry, including reaction pathway prediction, molecular property modeling, drug discovery simulations, and process optimization. Overall, integrating AI and ML with VM allocation represents a promising and scalable approach for advancing intelligent, efficient, and sustainable computational infrastructures within the modern chemical industry.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60007102",
+            "afid": "60007102",
+            "affilname": "Dr. B.R. Ambedkar National Institute of Technology",
+            "affiliation-city": "Jalandhar",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "re",
+        "subtypeDescription": "Review",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58148623500",
+            "authid": "58148623500",
+            "authname": "Ankit ",
+            "surname": "Ankit",
+            "given-name": null,
+            "initials": null,
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60007102"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59092240600",
+            "authid": "59092240600",
+            "authname": "Singh A.",
+            "surname": "Singh",
+            "given-name": "Amritpal",
+            "initials": "A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60007102"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Artificial intelligence | Chemical industry | Cloud computing | Computational chemistry | Heterocyclic compounds | High-performance computing | Machine learning | Predictive modeling | Resource allocation | Virtual machines",
+        "source-id": "24112",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041724143"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041724143?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041724143&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041724143&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041724143",
+        "dc:identifier": "SCOPUS_ID:105041724143",
+        "eid": "2-s2.0-105041724143",
+        "dc:title": "A Scalable and High-Quality Qubit Mapping and Shuttling Framework for Neutral Atom Quantum Devices",
+        "dc:creator": "Hsieh S.Y.",
+        "prism:publicationName": "Proceedings of the Asia and South Pacific Design Automation Conference ASP DAC",
+        "prism:issn": "21536961",
+        "prism:eIssn": "2153697X",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331591236]"
+          }
+        ],
+        "prism:pageRange": "184-190",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ASP-DAC66049.2026.11420425",
+        "dc:description": "Advanced neutral atom quantum systems are being developed by the industry due to its unique hardware features that enable efficient quantum circuit execution. In fact, neutral atom quantum systems are the only platforms that simultaneously support both long-range qubit interactions and native multi-qubit gates. However, the unique characteristics of neutral atom devices limit the applicability of existing qubit mapping methods developed for other quantum devices, and the state-of-the-art mapping approach [13] for neutral atom devices suffers from long runtime and low shuttle scheduling parallelism. We introduce a novel mapping and shuttling framework for neutral atom devices. We first partition the input circuit into a sequence of subcircuits, each associated with a mapping that enables the execution of all gates in the subcircuit. To find these mappings efficiently, we adopt a flexible strategy that dynamically switches between two mapping search methods. Then, for each pair of consecutive mappings, we schedule the shuttling operations required to transition between them and prioritize timing-critical operations to improve parallelism. We performed experiments on three benchmark sets, including circuits with up to 1617 qubits and more than 100,000 gates. Our proposed framework resulted in high-quality routing solutions and consistently achieves higher fidelity with shorter runtime compared to existing approaches.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60018029",
+            "afid": "60018029",
+            "affilname": "National Tsing Hua University",
+            "affiliation-city": "Hsinchu",
+            "affiliation-country": "Taiwan"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60579452900",
+            "authid": "60579452900",
+            "authname": "Hsieh S.Y.",
+            "surname": "Hsieh",
+            "given-name": "Sung Ying",
+            "initials": "S.Y.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60018029"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7005317292",
+            "authid": "7005317292",
+            "authname": "Mak W.K.",
+            "surname": "Mak",
+            "given-name": "Wai Kei",
+            "initials": "W.K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60018029"
+              }
+            ]
+          }
+        ],
+        "source-id": "21101283268",
+        "fund-acr": "NSTC",
+        "fund-no": "114-2221-E-007-138-MY3",
+        "fund-sponsor": "National Science and Technology Council",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041723136"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041723136?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041723136&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041723136&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041723136",
+        "dc:identifier": "SCOPUS_ID:105041723136",
+        "eid": "2-s2.0-105041723136",
+        "dc:title": "Hardware-Efficient Union-Find Decoder Towards Scalable Topological Quantum Codes",
+        "dc:creator": "Liang S.",
+        "prism:publicationName": "Proceedings of the Asia and South Pacific Design Automation Conference ASP DAC",
+        "prism:issn": "21536961",
+        "prism:eIssn": "2153697X",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331591236]"
+          }
+        ],
+        "prism:pageRange": "77-82",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ASP-DAC66049.2026.11420605",
+        "dc:description": "Quantum Error Correction (QEC) is essential for realizing large-scale, fault-tolerant quantum computing. Among them, topological quantum codes, which encode logical qubits in a lattice of physical qubits, have attracted considerable attention in both academia and industry. A key challenge, however, lies in designing decoders that meet the stringent latency and hardware efficiency requirements of practical quantum systems. Among mainstream approaches, the Union-Find (UF) decoder offers exceptionally low latency, but existing implementations often suffer from substantial hardware inefficiency. To address this limitation, we focus on developing a scalable UF decoder through general-purpose hardware architecture optimization. Experimental results demonstrate that our optimized UF decoder achieves good scalability in hardware overhead. Future directions include exploring advanced memory technologies and scheduling strategies to further improve memory efficiency in UF-based decoders, co-designing decoding algorithms and custom hardware to achieve better accuracy-latency tradeoffs, and optimizing QEC solutions for large-scale distributed quantum computing systems.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60015150",
+            "afid": "60015150",
+            "affilname": "Imperial College London",
+            "affiliation-city": "London",
+            "affiliation-country": "United Kingdom"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60119141",
+            "afid": "60119141",
+            "affilname": "Rutgers University\u2013New Brunswick",
+            "affiliation-city": "New Brunswick",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "6"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59333764100",
+            "authid": "59333764100",
+            "authname": "Liang S.",
+            "surname": "Liang",
+            "given-name": "Shuang",
+            "initials": "S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015150"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60579830300",
+            "authid": "60579830300",
+            "authname": "Xu J.",
+            "surname": "Xu",
+            "given-name": "Jubo",
+            "initials": "J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015150"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59333631200",
+            "authid": "59333631200",
+            "authname": "Lu Y.",
+            "surname": "Lu",
+            "given-name": "Yuncheng",
+            "initials": "Y.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015150"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58553118600",
+            "authid": "58553118600",
+            "authname": "Chen H.M.",
+            "surname": "Chen",
+            "given-name": "Hao Mark",
+            "initials": "H.M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015150"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57203738678",
+            "authid": "57203738678",
+            "authname": "Yuan B.",
+            "surname": "Yuan",
+            "given-name": "Bo",
+            "initials": "B.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60119141"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "6",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57194654551",
+            "authid": "57194654551",
+            "authname": "Fan H.",
+            "surname": "Fan",
+            "given-name": "Hongxiang",
+            "initials": "H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015150"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Hardware Design | QEC Decoder | Quantum Error Correction | Surface Code | Union-Find",
+        "source-id": "21101283268",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041684926"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041684926?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041684926&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041684926&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041684926",
+        "dc:identifier": "SCOPUS_ID:105041684926",
+        "eid": "2-s2.0-105041684926",
+        "dc:title": "Quantum Gantt Charts for Spatial Data Engineering: Visualizing Hyperslab Bottlenecks, Pipeline Multiplication, and Quantum Candidate Stages",
+        "dc:creator": "Mahidul H.M.",
+        "prism:publicationName": "2026 4th International Conference on Distributed Computing and High Performance Computing Dchpc 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331563141]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/DCHPC69296.2026.11517248",
+        "dc:description": "Spatial data engineering pipelines routinely access multi-dimensional Earth-observation arrays by slicing regions-of-interest, time windows, and band subsets. In widely used array APIs, such subset access is expressed as a hyperslab selection. While hyperslabs are essential for partial access, they can also induce hyperslabbing overhead: repeated small subset reads that trigger disproportionate I/O, decompression, and orchestration costs relative to the numerical operations on the retrieved pixels. This paper develops a standards-grounded, visualization-first narrative based on Quantum Gantt Charts (QGANTT) and Quantum Network Diagrams (QND). The manuscript contributes a compact diagram grammar tailored to spatial indexing, chunked storage, masks, and joins; three synthetic case studies with explicit numbers showing how hyperslabbing arises; a contrast between QGANTT and BPMN/UML; a roadmap for a JavaScript prototype that renders QGANTT from JSON into interactive diagrams; and a clear novelty statement contrasting QGANTT with existing GIS workflow representations and quantum-inspired remote sensing work. A scope disclaimer prevents over-claims and keeps quantum references as annotations only.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60020513",
+            "afid": "60020513",
+            "affilname": "HSE University",
+            "affiliation-city": "Moscow",
+            "affiliation-country": "Russian Federation"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60688133900",
+            "authid": "60688133900",
+            "orcid": "0009-0008-3537-3794",
+            "authname": "Mahidul H.M.",
+            "surname": "Mahidul",
+            "given-name": "Haque Munshi",
+            "initials": "H.M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60020513"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "chunking | Cloud Optimized GeoTIFF | geospatial | hyperslab | OGC WCS | quantum candidate stages | Quantum Gantt Charts | spatial data engineering | STAC | workflow visualization | Zarr",
+        "source-id": "21101449365",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041649572"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041649572?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041649572&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041649572&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041649572",
+        "dc:identifier": "SCOPUS_ID:105041649572",
+        "eid": "2-s2.0-105041649572",
+        "dc:title": "Leverage Quantum Computing and Artificial Intelligence for Complex Problem Resolution: Innovative Optimization Framework",
+        "dc:creator": "Pithani S.K.",
+        "prism:publicationName": "Proceedings of International Conference on Intelligent Computing Iconic 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798319520241]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ICONIC67661.2026.11517728",
+        "dc:description": "Optimization problems that are computationally intractable can be tackled with the help of AI and quantum computing. Standard optimization techniques are ill-equipped to deal with high-dimensional search spaces and non-linear constraints in domains such as logistics, finance, energy management, pharmaceutical research, and large-scale industrial scheduling. Using quantum computing with AI-driven learning, this research presents a hybrid optimization strategy that enhances the efficiency and accuracy of problem-solving. Adaptive optimization, parameter changes, and pattern discovery are all part of machine learning models, whereas quantum annealing and variational quantum eigen solvers simultaneously explore massive solution spaces. The proposed method uses quantum probabilistic computation and heuristic refining based on AI to reduce computational complexity and speed up the convergence of global optimums. While quantum computers optimize computationally expensively at the quantum-classical interface, deep learning models preprocess and extract features. Compared to metaheuristics, simulation-based performance analysis improves both the quality of solutions and the speed of convergence. The study demonstrated that AI frameworks boosted with quantum computing may solve combinatorial optimization problems and NP-hard problems. Using a computational paradigm that is both scalable and future-proof, this work reimagines optimization in the scientific, industrial, and engineering spheres.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60094571",
+            "afid": "60094571",
+            "affilname": "Lovely Professional University",
+            "affiliation-city": "Phagwara",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60109336",
+            "afid": "60109336",
+            "affilname": "Saveetha School of Engineering",
+            "affiliation-city": "Chennai",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60042753",
+            "afid": "60042753",
+            "affilname": "Zarqa University",
+            "affiliation-city": "Zarqa",
+            "affiliation-country": "Jordan"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60097693",
+            "afid": "60097693",
+            "affilname": "Gokaraju Rangaraju Institute of Engineering & Technology",
+            "affiliation-city": "Hyderabad",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60122462",
+            "afid": "60122462",
+            "affilname": "University of Business and Technology",
+            "affiliation-city": "Jeddah",
+            "affiliation-country": "Saudi Arabia"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/134336109",
+            "afid": "134336109",
+            "affilname": "Kastech Solutions LLC",
+            "affiliation-city": "Katy",
+            "affiliation-country": "United States"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/134336777",
+            "afid": "134336777",
+            "affilname": "Bharath Institute of Science and Technology (BIHER)",
+            "affiliation-city": null,
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "6"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60689381600",
+            "authid": "60689381600",
+            "authname": "Pithani S.K.",
+            "surname": "Pithani",
+            "given-name": "Suresh Kumar",
+            "initials": "S.K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "134336109"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58625754200",
+            "authid": "58625754200",
+            "authname": "Awwad H.",
+            "surname": "Awwad",
+            "given-name": "Hebatullah",
+            "initials": "H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60042753"
+              },
+              {
+                "@_fa": "true",
+                "$": "60122462"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60688834700",
+            "authid": "60688834700",
+            "authname": "Nithiya J.L.",
+            "surname": "Nithiya",
+            "given-name": "J. Lethisia",
+            "initials": "J.L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "134336777"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58094905300",
+            "authid": "58094905300",
+            "authname": "Shobana D.",
+            "surname": "Shobana",
+            "given-name": "D.",
+            "initials": "D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60109336"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60008155300",
+            "authid": "60008155300",
+            "authname": "Parimala R.",
+            "surname": "Parimala",
+            "given-name": "Rajini",
+            "initials": "R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60097693"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "6",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59333375800",
+            "authid": "59333375800",
+            "authname": "Dutt A.",
+            "surname": "Dutt",
+            "given-name": "Amit",
+            "initials": "A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60094571"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Combinatorial Optimization | Hybrid Optimization | Quantum Annealing | Quantum-Classical Integration | Variational Algorithms",
+        "source-id": "21101449353",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041643354"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041643354?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041643354&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041643354&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041643354",
+        "dc:identifier": "SCOPUS_ID:105041643354",
+        "eid": "2-s2.0-105041643354",
+        "dc:title": "Intelligent Swarm Algorithms for Intensify Blockchain-Cloud Ecosystem Security",
+        "dc:creator": "Ramanjaiah G.",
+        "prism:publicationName": "2026 IEEE International Conference for Convergence in Computing Technology I3ctcon 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331576561]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/I3CTCON68242.2026.11507666",
+        "dc:description": "Blockchain and cloud computing are two domains that can provide a wide range of applications, which offer high security for cloud data. Combining these two domains creates a fusion-based model that addresses new security challenges, including data theft, abnormal nodes, and invalid nodes. Cloud computing primarily provides online services, including data storage, security, task scheduling, and resource allocation. In this paper, Intelligent Swarm Algorithms (ISA) are introduced as a Novel Optimization-Driven Security System (NODSS) for blockchain-cloud ecosystems (BCE) to address several issues. The ISA model uses the Quantum-Integrated Swarm Optimization (QISO) for sustainable cloud operations. It is also helpful in improving blockchain speed by validating blocks in the cloud network and effectively processing scheduling in the cloud. It combines the principles of quantum computing with swarm intelligence to create a robust intrusion detection system (IDS). Experimental analysis demonstrates that the proposed approach, when applied to high-dimensional datasets, effectively utilizes cloud resource scheduling. Finally, the proposed approach demonstrates high performance in terms of security, speed, and efficiency.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60411052",
+            "afid": "60411052",
+            "affilname": "School of Computer Science & Artificial Intelligence",
+            "affiliation-city": "Warangal",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60081053",
+            "afid": "60081053",
+            "affilname": "R.V.R. & J.C.College of Engineering",
+            "affiliation-city": "Guntur",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60115565",
+            "afid": "60115565",
+            "affilname": "Vignan's Nirula Institute of Technology and Science for Women",
+            "affiliation-city": "Guntur",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60094004",
+            "afid": "60094004",
+            "affilname": "Parvathaneni Brahmayya Siddhartha College of Arts & Science",
+            "affiliation-city": "Vijayawada",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "4"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59329336100",
+            "authid": "59329336100",
+            "authname": "Ramanjaiah G.",
+            "surname": "Ramanjaiah",
+            "given-name": "Ganji",
+            "initials": "G.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60411052"
+              },
+              {
+                "@_fa": "true",
+                "$": "60081053"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58261701700",
+            "authid": "58261701700",
+            "authname": "Maram B.",
+            "surname": "Maram",
+            "given-name": "Balajee",
+            "initials": "B.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60411052"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57221744929",
+            "authid": "57221744929",
+            "authname": "Ramakrishna K.V.S.S.",
+            "surname": "Ramakrishna",
+            "given-name": "Komanduri Venkata Sesha Sai",
+            "initials": "K.V.S.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60115565"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57202857932",
+            "authid": "57202857932",
+            "authname": "Kiran T.S.R.",
+            "surname": "Kiran",
+            "given-name": "Tummala Srinivasa Ravi",
+            "initials": "T.S.R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60094004"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Blockchain | Cloud Computing | Intelligent Swarm Algorithms (ISA) | Novel Optimization-Driven Security System (NODSS)",
+        "source-id": "21101449337",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041630558"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041630558?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041630558&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041630558&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041630558",
+        "dc:identifier": "SCOPUS_ID:105041630558",
+        "eid": "2-s2.0-105041630558",
+        "dc:title": "A Post-Quantum Secure Cloud-Edge-End Collaborative Computing Framework: Design and Verification of a Scalable Architecture for Cross-Industry Privacy-Preserving Computation",
+        "dc:creator": "Song C.",
+        "prism:publicationName": "2026 9th International Conference on Advanced Algorithms and Control Engineering Icaace 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331583255]"
+          }
+        ],
+        "prism:pageRange": "1981-1984",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/ICAACE69793.2026.11509188",
+        "dc:description": "Quantum computing threatens data security in cloud-edge-end architectures. We introduce PQ-CEC, a unified framework integrating post-quantum cryptography (Kyber-512, Dilithium-2), privacy-preserving computation (BFV homomorphic encryption, federated learning), and a DQN-based dynamic task offloading strategy to optimize latency and energy. Evaluated on financial and medical datasets, PQ-CEC achieves NIST PQC Level 2 security with merely an 18.7% overhead increase versus RSA. Against existing post-quantum federated learning baselines, it reduces end-to-end latency by 42.3% and sustains 82% throughput across 100 nodes. Furthermore, membership inference attacks fail (51.3% success rate), confirming robust privacy. PQ-CEC ultimately provides a scalable, efficient architecture balancing forward-looking security with cross-industry collaboration.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60084546",
+            "afid": "60084546",
+            "affilname": "Chengdu Medical College",
+            "affiliation-city": "Chengdu",
+            "affiliation-country": "China"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/126143183",
+            "afid": "126143183",
+            "affilname": "Ltd.",
+            "affiliation-city": "Jinan",
+            "affiliation-country": "China"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "4"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60689742000",
+            "authid": "60689742000",
+            "authname": "Song C.",
+            "surname": "Song",
+            "given-name": "Changran",
+            "initials": "C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "126143183"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60688645600",
+            "authid": "60688645600",
+            "authname": "Xu J.",
+            "surname": "Xu",
+            "given-name": "Jianchao",
+            "initials": "J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "126143183"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60688645700",
+            "authid": "60688645700",
+            "authname": "Zhang Y.",
+            "surname": "Zhang",
+            "given-name": "Ying",
+            "initials": "Y.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "126143183"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60529693500",
+            "authid": "60529693500",
+            "authname": "Chang Y.",
+            "surname": "Chang",
+            "given-name": "Yue",
+            "initials": "Y.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60084546"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Cloud-edge-end collaboration | Deep reinforcement learning | Federated learning | Homomorphic encryption | Post-quantum cryptography | Privacy-preserving computation",
+        "source-id": "21101449335",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041627742"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041627742?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041627742&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041627742&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041627742",
+        "dc:identifier": "SCOPUS_ID:105041627742",
+        "eid": "2-s2.0-105041627742",
+        "dc:title": "2026 International Conference on Smart Futuristic Technology, ICSFT 2026",
+        "prism:publicationName": "2026 International Conference on Smart Futuristic Technology Icsft 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798350357073]"
+          }
+        ],
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "dc:description": "The proceedings contain 335 papers. The topics discussed include: unveiling hidden biases in numerical weather prediction based on machine learning models; classroom allocation and attendance portal: a web-based solution for educational resource management; a novel hybrid GWO-FIS: an optimized fuzzy inference system tuned by grey wolf optimizer for real-time intruder risk assessment in video surveillance; bull and bear phase detection of BankNifty using the convolution of LSTM and ADF; multi-cloud program management for large scale deployment; a unified deep learning and web application framework for automated heart disease prediction and dietary guidance; quantum-resistant decentralized file sharing platform with zero-knowledge access control; and real time malware detection using explainable AI and deep learning.",
+        "citedby-count": "0",
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cr",
+        "subtypeDescription": "Conference Review",
+        "author-count": {
+          "@limit": "100"
+        },
+        "source-id": "21101449336",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041573950"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041573950?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041573950&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041573950&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041573950",
+        "dc:identifier": "SCOPUS_ID:105041573950",
+        "eid": "2-s2.0-105041573950",
+        "dc:title": "Quantum Machine Learning-Driven AI Predictive Model for Cluster-Level Optimization of Manufacturing Line",
+        "dc:creator": "Sharma R.",
+        "prism:publicationName": "Proceedings of International Conference on Next Gen Quantum and Advanced Computing Algorithms Security and Beyond Nqcomp 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331559359]"
+          }
+        ],
+        "prism:pageRange": "396-401",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/NQComp68334.2026.11497727",
+        "dc:description": "This paper presents a Quantum Machine Learning- Driven AI Predictive Model (QML-AI PM) for cluster-level optimization of manufacturing lines. The proposed framework integrates Quantum Features Encoding (QFE), Variation Quantum Circuits (V.Q.C.), and the Quantum Approximate Optimization Algorithm (QAOA) with advanced AI models to address uncertainty, nonlinear behavior, and high-dimensional interactions in industrial environments. A combined dataset of multi-cluster manufacturing operations was used to evaluate the system, and performance was compared with classical models such as SVM, RF, LSTM, and XGBoost. Results show that the proposed model achieves 94.6% prediction accuracy, 93.4% optimization efficiency, and lower computation time, outperforming all baseline techniques. The hybrid architecture significantly improves scheduling, resource allocation, and predictive maintenance at the cluster scale. Overall, the QML-AI PM demonstrates substantial potential for next-generation smart manufacturing and establishes a foundation for future quantum-enabled industrial optimization.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60021318",
+            "afid": "60021318",
+            "affilname": "Maulana Azad National Institute of Technology",
+            "affiliation-city": "Bhopal",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60105687",
+            "afid": "60105687",
+            "affilname": "Amity University Madhya Pradesh",
+            "affiliation-city": "Gwalior",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60687367400",
+            "authid": "60687367400",
+            "authname": "Sharma R.",
+            "surname": "Sharma",
+            "given-name": "Rajan",
+            "initials": "R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105687"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57219432984",
+            "authid": "57219432984",
+            "authname": "Khan N.",
+            "surname": "Khan",
+            "given-name": "Nasir",
+            "initials": "N.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105687"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57201501596",
+            "authid": "57201501596",
+            "authname": "Mishra P.",
+            "surname": "Mishra",
+            "given-name": "Pushyamitra",
+            "initials": "P.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60021318"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "AI-Based Predictive Modeling | Cluster-Level Manufacturing Optimization Production Line Scheduling | Quantum Machine Learning (QML) | Uncertainty-Driven Decision Systems",
+        "source-id": "21101449201",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041573552"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041573552?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041573552&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041573552&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041573552",
+        "dc:identifier": "SCOPUS_ID:105041573552",
+        "eid": "2-s2.0-105041573552",
+        "dc:title": "Q-EMS: A Hybrid Quantum-AI-IoT Framework for Smart Electronics Manufacturing Systems",
+        "dc:creator": "Jeya Bharathi M.",
+        "prism:publicationName": "Proceedings of International Conference on Next Gen Quantum and Advanced Computing Algorithms Security and Beyond Nqcomp 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331559359]"
+          }
+        ],
+        "prism:pageRange": "379-384",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/NQComp68334.2026.11497787",
+        "dc:description": "There is increasing pressure on modern SMT and THT manufacturing lines to maintain secure data exchange across linked equipment, optimise machine scheduling, and increase inspection accuracy. Large optimisation spaces, small defect samples, and growing cybersecurity risks are challenges for traditional AI and automation, which aid in meeting these demands. In order to improve decision-making in the electronics manufacturing industry, this paper introduces Q-EMS, a hybrid Quantum-AI-IoT framework. The system integrates deep learning inspection, quantum-assisted defect classification, IoT-based data collection, and quantum optimisation for placement and scheduling tasks. Factory data is further protected by a quantum-secure communication layer. The potential of combining quantum computing with current smart-factory technologies is demonstrated by preliminary evaluations, which show improvements in defect detection and lower scheduling costs.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60005147",
+            "afid": "60005147",
+            "affilname": "SASTRA Deemed University",
+            "affiliation-city": "Thanjavur",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60077564",
+            "afid": "60077564",
+            "affilname": "RMK Engineering College",
+            "affiliation-city": "Kavarapettai",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60275697",
+            "afid": "60275697",
+            "affilname": "Dhanalakshmi Srinivasan University",
+            "affiliation-city": "Tiruchirappalli",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "5"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57908156300",
+            "authid": "57908156300",
+            "authname": "Jeya Bharathi M.",
+            "surname": "Jeya Bharathi",
+            "given-name": "M.",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60005147"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57201977945",
+            "authid": "57201977945",
+            "authname": "Nivedha M.",
+            "surname": "Nivedha",
+            "given-name": "M.",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60005147"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57221085216",
+            "authid": "57221085216",
+            "authname": "Perarasi M.",
+            "surname": "Perarasi",
+            "given-name": "M.",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60005147"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/59714872600",
+            "authid": "59714872600",
+            "authname": "Karthikeyan C.",
+            "surname": "Karthikeyan",
+            "given-name": "C.",
+            "initials": "C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60077564"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60196167400",
+            "authid": "60196167400",
+            "authname": "Hariharan D.",
+            "surname": "Hariharan",
+            "given-name": "D.",
+            "initials": "D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60275697"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "IoT | QAOA | Quantum Machine Learning | Smart Manufacturing | SMT | THT",
+        "source-id": "21101449201",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041567227"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041567227?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041567227&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041567227&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041567227",
+        "dc:identifier": "SCOPUS_ID:105041567227",
+        "eid": "2-s2.0-105041567227",
+        "dc:title": "Precision geospatial targeting for cost-effective tuberculosis case finding in Eastern Uganda: a quasi-experimental study",
+        "dc:creator": "Brianwong C.J.",
+        "prism:publicationName": "Therapeutic Advances in Infectious Disease",
+        "prism:issn": "20499361",
+        "prism:eIssn": "2049937X",
+        "prism:volume": "13",
+        "prism:pageRange": null,
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "January-December 2026",
+        "prism:doi": "10.1177/20499361261456596",
+        "dc:description": "Background: Universal community-based tuberculosis (TB) screening in high-burden settings is resource-intensive and inefficient, frequently missing cases and leading to suboptimal resource allocation. Integrating routine surveillance data with geospatial analytics offers a promising approach to enhance the efficiency and cost-effectiveness of active case finding. Objective: To evaluate whether integrating Uganda\u2019s electronic Case-Based Surveillance System (eCBSS) data with geospatial hotspot analytics improves the efficiency, yield and cost-effectiveness of integrated TB case finding (CAST+) in Eastern Uganda Design: We conducted a quasi-experimental before-and-after study comparing a universal community screening campaign (September 2022) with a geospatially targeted campaign (March 2024) in Eastern Uganda. Methods: We analysed routine eCBSS data from 166 diagnostic and treatment units using a sequential two-stage geospatial approach in Quantum Geographic Information System (QGIS). Statistically significant hotspot parishes were identified using the Getis-Ord Gi* statistic (p\u2009<\u20090.05), followed by the prioritisation of villages reporting\u2009>\u20092 bacteriologically confirmed TB cases (March 2023\u2013February 2024). Comparative effectiveness was assessed with a cluster-adjusted chi-square test (Rao-Scott correction). Cost-effectiveness was evaluated from the provider perspective using inflation-adjusted 2024 USD costs, disability-adjusted life years (DALYs) averted, cost-effectiveness ratios (CERs) and incremental cost-effectiveness ratios (ICERs). Results: The targeted strategy screened 49,373 individuals across 313 villages, compared with 627,082 in 3252 villages under the universal campaign, representing a 92.1% reduction in screening volume. Despite this, TB yield increased by 10% (1.68%\u20131.85%; p\u2009<\u20090.001). Total inflation-adjusted costs declined by 90.9% (from USD 62,804 to USD 5704), unit cost per TB case fell by 55.2% (USD 82.20\u2013USD 36.80), and cost per DALY averted decreased from USD 4.72 to USD 2.11 (ICER: USD 5.39\u2009per DALY averted). All diagnosed TB cases were initiated on treatment. Conclusion: eCBSS-guided geospatial targeting improved efficiency, precision and cost-effectiveness of TB screening, supporting a shift from universal to targeted TB case finding, and provides programmatic evidence for high-value public health interventions in resource-limited settings.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/112639364",
+            "afid": "112639364",
+            "affilname": "Baylor College of Medicine Children's Foundation",
+            "affiliation-city": "Kampala",
+            "affiliation-country": "Uganda"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "7"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60686328100",
+            "authid": "60686328100",
+            "orcid": "0009-0005-1548-2684",
+            "authname": "Brianwong C.J.",
+            "surname": "Brianwong",
+            "given-name": "Clark Joshua",
+            "initials": "C.J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60686406600",
+            "authid": "60686406600",
+            "authname": "Cherotin D.",
+            "surname": "Cherotin",
+            "given-name": "Diana",
+            "initials": "D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60686719600",
+            "authid": "60686719600",
+            "authname": "Zimwanguyiza L.S.",
+            "surname": "Zimwanguyiza",
+            "given-name": "Lwanga Sssekiswa",
+            "initials": "L.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60686257800",
+            "authid": "60686257800",
+            "authname": "Jjuuko R.K.",
+            "surname": "Jjuuko",
+            "given-name": "Richard Kyakuwa",
+            "initials": "R.K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/36439791400",
+            "authid": "36439791400",
+            "authname": "Nahirya P.N.",
+            "surname": "Nahirya",
+            "given-name": "Patricia Ntege",
+            "initials": "P.N.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "6",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58868153300",
+            "authid": "58868153300",
+            "authname": "Mugume A.",
+            "surname": "Mugume",
+            "given-name": "Alexander",
+            "initials": "A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "7",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57216974231",
+            "authid": "57216974231",
+            "authname": "Kiragga D.",
+            "surname": "Kiragga",
+            "given-name": "Dithan",
+            "initials": "D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "112639364"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "electronic case-based surveillance system | geospatial mapping | tuberculosis hotspots | Uganda",
+        "source-id": "21100348991",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfullgold"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Gold"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041560702"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/105041560702?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=105041560702&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=105041560702&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/105041560702",
+        "dc:identifier": "SCOPUS_ID:105041560702",
+        "eid": "2-s2.0-105041560702",
+        "dc:title": "A Hybrid Quantum-Classical GA-PSO Framework for Optimizing Manufacturing Lines under Uncertainty",
+        "dc:creator": "Sharma R.",
+        "prism:publicationName": "Proceedings of International Conference on Next Gen Quantum and Advanced Computing Algorithms Security and Beyond Nqcomp 2026",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9798331559359]"
+          }
+        ],
+        "prism:pageRange": "390-395",
+        "prism:coverDate": "2026-01-01",
+        "prism:coverDisplayDate": "2026",
+        "prism:doi": "10.1109/NQComp68334.2026.11497681",
+        "dc:description": "Manufacturing lines operating under uncertainty require robust and intelligent optimization techniques to achieve high productivity and system stability. This paper proposes a Hybrid Quantum-Classical GA-PSO (QPSO) Framework that synthesizes Genetic Algorithm (G.A.) with Particle Swarm Optimization (P.S.O.) with quantum-inspired operators to enhance global exploration and convergence efficiency. The model incorporates a stochastic uncertainty module that accounts for fluctuating processing times, machine instability, and variable job demands. Experimental evaluation using a synthetic flexible job-shop dataset demonstrates that the proposed hybrid approach significantly reduces make-span, improves optimization accuracy, and shortens convergence time compared to conventional GA, PSO, GA-PSO, and QPSO techniques. The framework also achieves superior stability across multiple simulation runs, highlighting its robustness in dynamic and unpredictable environments. The findings confirm that quantum-augmented meta-heuristics can serve as powerful tools for next-generation industrial optimization, particularly within Industry 4.0 and uncertainty-driven manufacturing ecosystems.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60021318",
+            "afid": "60021318",
+            "affilname": "Maulana Azad National Institute of Technology",
+            "affiliation-city": "Bhopal",
+            "affiliation-country": "India"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60105687",
+            "afid": "60105687",
+            "affilname": "Amity University Madhya Pradesh",
+            "affiliation-city": "Gwalior",
+            "affiliation-country": "India"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/60687367400",
+            "authid": "60687367400",
+            "authname": "Sharma R.",
+            "surname": "Sharma",
+            "given-name": "Rajan",
+            "initials": "R.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105687"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57219432984",
+            "authid": "57219432984",
+            "authname": "Khan N.",
+            "surname": "Khan",
+            "given-name": "Nasir",
+            "initials": "N.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60105687"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57201501596",
+            "authid": "57201501596",
+            "authname": "Mishra P.",
+            "surname": "Mishra",
+            "given-name": "Pushyamitra",
+            "initials": "P.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60021318"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "GA-PSO Hybrid Model | Manufacturing Line Scheduling | Quantum Optimization | Smart Manufacturing | Uncertainty Modeling",
+        "source-id": "21101449201",
+        "openaccess": "0",
+        "openaccessFlag": false
+      }
+    ]
+  }
+}

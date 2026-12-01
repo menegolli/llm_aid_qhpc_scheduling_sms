@@ -1,0 +1,2526 @@
+{
+  "search-results": {
+    "opensearch:totalResults": "6256",
+    "opensearch:itemsPerPage": "25",
+    "opensearch:Query": {
+      "@role": "request",
+      "@searchTerms": "(TITLE-ABS-KEY(QPU OR QPUs OR NISQ OR \"quantum classical\" OR \"classical quantum\" OR \"quantum HPC\" OR \"HPC quantum\") OR (TITLE-ABS-KEY(quantum) AND TITLE-ABS-KEY(computer OR computing OR computation OR processor OR accelerator OR hardware OR device OR circuit OR program OR workload OR workflow OR job OR task OR backend OR \"back end\" OR provider OR middleware OR runtime OR cloud OR HPC OR service))) AND (TITLE-ABS-KEY(schedul* OR coschedul* OR orchestrat* OR queu* OR \"execution plan*\" OR \"job submission\" OR \"admission control\" OR \"load balanc*\" OR \"co execution\" OR coexecution OR multiprogramm* OR \"multi programming\" OR \"time sharing\" OR timesharing OR \"resource broker*\") OR TITLE-ABS-KEY((job OR task OR workload OR workflow OR circuit OR resource OR program OR QPU OR QPUs OR \"quantum processor\" OR \"time slot\" OR timeslot OR subcircuit OR kernel) W/4 (manag* OR allocat* OR coallocat* OR \"co allocation\" OR reservat* OR reserve OR reserved OR reserving OR dispatch* OR batch* OR placement OR offload* OR \"distributed execution\")) OR TITLE-ABS-KEY((backend OR \"back end\" OR provider OR QPU OR QPUs OR \"quantum processor\" OR \"quantum processing unit\" OR \"quantum device\" OR \"quantum computer\") W/4 (select OR selects OR selecting OR selected OR selection OR choos* OR choice OR chosen OR assign* OR rank*)))",
+      "@startPage": ""
+    },
+    "cursor": {
+      "@current": "rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABMBv1dAAMMTA1MDU0NjY1NDc1",
+      "@next": "rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABLzGVdAAKMDAyMzU4NzM3NQ=="
+    },
+    "link": [
+      {
+        "@_fa": "true",
+        "@ref": "self",
+        "@href": "https://api.elsevier.com/content/search/scopus?cursor=rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABMBv1dAAMMTA1MDU0NjY1NDc1&count=25&query=%28TITLE-ABS-KEY%28QPU+OR+QPUs+OR+NISQ+OR+%22quantum+classical%22+OR+%22classical+quantum%22+OR+%22quantum+HPC%22+OR+%22HPC+quantum%22%29+OR+%28TITLE-ABS-KEY%28quantum%29+AND+TITLE-ABS-KEY%28computer+OR+computing+OR+computation+OR+processor+OR+accelerator+OR+hardware+OR+device+OR+circuit+OR+program+OR+workload+OR+workflow+OR+job+OR+task+OR+backend+OR+%22back+end%22+OR+provider+OR+middleware+OR+runtime+OR+cloud+OR+HPC+OR+service%29%29%29+AND+%28TITLE-ABS-KEY%28schedul*+OR+coschedul*+OR+orchestrat*+OR+queu*+OR+%22execution+plan*%22+OR+%22job+submission%22+OR+%22admission+control%22+OR+%22load+balanc*%22+OR+%22co+execution%22+OR+coexecution+OR+multiprogramm*+OR+%22multi+programming%22+OR+%22time+sharing%22+OR+timesharing+OR+%22resource+broker*%22%29+OR+TITLE-ABS-KEY%28%28job+OR+task+OR+workload+OR+workflow+OR+circuit+OR+resource+OR+program+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22time+slot%22+OR+timeslot+OR+subcircuit+OR+kernel%29+W%2F4+%28manag*+OR+allocat*+OR+coallocat*+OR+%22co+allocation%22+OR+reservat*+OR+reserve+OR+reserved+OR+reserving+OR+dispatch*+OR+batch*+OR+placement+OR+offload*+OR+%22distributed+execution%22%29%29+OR+TITLE-ABS-KEY%28%28backend+OR+%22back+end%22+OR+provider+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22quantum+processing+unit%22+OR+%22quantum+device%22+OR+%22quantum+computer%22%29+W%2F4+%28select+OR+selects+OR+selecting+OR+selected+OR+selection+OR+choos*+OR+choice+OR+chosen+OR+assign*+OR+rank*%29%29%29&view=COMPLETE&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "first",
+        "@href": "https://api.elsevier.com/content/search/scopus?cursor=*&count=25&query=%28TITLE-ABS-KEY%28QPU+OR+QPUs+OR+NISQ+OR+%22quantum+classical%22+OR+%22classical+quantum%22+OR+%22quantum+HPC%22+OR+%22HPC+quantum%22%29+OR+%28TITLE-ABS-KEY%28quantum%29+AND+TITLE-ABS-KEY%28computer+OR+computing+OR+computation+OR+processor+OR+accelerator+OR+hardware+OR+device+OR+circuit+OR+program+OR+workload+OR+workflow+OR+job+OR+task+OR+backend+OR+%22back+end%22+OR+provider+OR+middleware+OR+runtime+OR+cloud+OR+HPC+OR+service%29%29%29+AND+%28TITLE-ABS-KEY%28schedul*+OR+coschedul*+OR+orchestrat*+OR+queu*+OR+%22execution+plan*%22+OR+%22job+submission%22+OR+%22admission+control%22+OR+%22load+balanc*%22+OR+%22co+execution%22+OR+coexecution+OR+multiprogramm*+OR+%22multi+programming%22+OR+%22time+sharing%22+OR+timesharing+OR+%22resource+broker*%22%29+OR+TITLE-ABS-KEY%28%28job+OR+task+OR+workload+OR+workflow+OR+circuit+OR+resource+OR+program+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22time+slot%22+OR+timeslot+OR+subcircuit+OR+kernel%29+W%2F4+%28manag*+OR+allocat*+OR+coallocat*+OR+%22co+allocation%22+OR+reservat*+OR+reserve+OR+reserved+OR+reserving+OR+dispatch*+OR+batch*+OR+placement+OR+offload*+OR+%22distributed+execution%22%29%29+OR+TITLE-ABS-KEY%28%28backend+OR+%22back+end%22+OR+provider+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22quantum+processing+unit%22+OR+%22quantum+device%22+OR+%22quantum+computer%22%29+W%2F4+%28select+OR+selects+OR+selecting+OR+selected+OR+selection+OR+choos*+OR+choice+OR+chosen+OR+assign*+OR+rank*%29%29%29&view=COMPLETE&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      },
+      {
+        "@_fa": "true",
+        "@ref": "next",
+        "@href": "https://api.elsevier.com/content/search/scopus?cursor=rO0ABXNyABFqYXZhLmxhbmcuSW50ZWdlchLioKT3gYc4AgABSQAFdmFsdWV4cgAQamF2YS5sYW5nLk51bWJlcoaslR0LlOCLAgAAeHABLzGVdAAKMDAyMzU4NzM3NQ%3D%3D&count=25&query=%28TITLE-ABS-KEY%28QPU+OR+QPUs+OR+NISQ+OR+%22quantum+classical%22+OR+%22classical+quantum%22+OR+%22quantum+HPC%22+OR+%22HPC+quantum%22%29+OR+%28TITLE-ABS-KEY%28quantum%29+AND+TITLE-ABS-KEY%28computer+OR+computing+OR+computation+OR+processor+OR+accelerator+OR+hardware+OR+device+OR+circuit+OR+program+OR+workload+OR+workflow+OR+job+OR+task+OR+backend+OR+%22back+end%22+OR+provider+OR+middleware+OR+runtime+OR+cloud+OR+HPC+OR+service%29%29%29+AND+%28TITLE-ABS-KEY%28schedul*+OR+coschedul*+OR+orchestrat*+OR+queu*+OR+%22execution+plan*%22+OR+%22job+submission%22+OR+%22admission+control%22+OR+%22load+balanc*%22+OR+%22co+execution%22+OR+coexecution+OR+multiprogramm*+OR+%22multi+programming%22+OR+%22time+sharing%22+OR+timesharing+OR+%22resource+broker*%22%29+OR+TITLE-ABS-KEY%28%28job+OR+task+OR+workload+OR+workflow+OR+circuit+OR+resource+OR+program+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22time+slot%22+OR+timeslot+OR+subcircuit+OR+kernel%29+W%2F4+%28manag*+OR+allocat*+OR+coallocat*+OR+%22co+allocation%22+OR+reservat*+OR+reserve+OR+reserved+OR+reserving+OR+dispatch*+OR+batch*+OR+placement+OR+offload*+OR+%22distributed+execution%22%29%29+OR+TITLE-ABS-KEY%28%28backend+OR+%22back+end%22+OR+provider+OR+QPU+OR+QPUs+OR+%22quantum+processor%22+OR+%22quantum+processing+unit%22+OR+%22quantum+device%22+OR+%22quantum+computer%22%29+W%2F4+%28select+OR+selects+OR+selecting+OR+selected+OR+selection+OR+choos*+OR+choice+OR+chosen+OR+assign*+OR+rank*%29%29%29&view=COMPLETE&httpAccept=application%2Fjson",
+        "@type": "application/json"
+      }
+    ],
+    "entry": [
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0027541973"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0027541973?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0027541973&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0027541973&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0027541973",
+        "dc:identifier": "SCOPUS_ID:0027541973",
+        "eid": "2-s2.0-0027541973",
+        "dc:title": "Using Processor-Cache Affinity Information in Shared-Memory Multiprocessor Scheduling",
+        "dc:creator": "Squillante M.S.",
+        "prism:publicationName": "IEEE Transactions on Parallel and Distributed Systems",
+        "prism:issn": "10459219",
+        "prism:volume": "4",
+        "prism:issueIdentifier": "2",
+        "prism:pageRange": "131-143",
+        "prism:coverDate": "1993-01-01",
+        "prism:coverDisplayDate": "February 1993",
+        "prism:doi": "10.1109/71.207589",
+        "dc:description": "In a shared-memory multiprocessor system, it may be more efficient to schedule a task on one processor than on another if relevant data already resides in a particular processor\u2019s cache. In this paper we study the effects of this type of processor affinity. We make the observation that tasks continuously alternate between executing at a processor and releasing this processor due to I/O, synchronization, quantum expiration, or preemption. These factors suggest that ignoring processor-cache affinity, which is typically the case in existing multiprocessor operating systems, can degrade performance. On the other hand, fixing tasks to run on specific processors may not be an appropriate alternative due to the potential load imbalance and the transitory nature of processor-cache affinity. We formulate queueing network models of different abstract scheduling policies, spanning the range from ignoring affinity to fixing tasks on processors. These models are solved via Mean Value Analysis, where possible, and by simulation otherwise. An analytic cache model is developed and used in these scheduling models to include the effects of an initial burst of cache misses experienced by tasks when they return to a processor for execution. A mean-value technique is also developed and used in the scheduling models to include the effects of increased bus traffic due to these bursts of cache misses. In comparing the different policies, our analysis shows that exploiting even the simplest forms of processor-cache affinity can potentially provide significant improvements over ignoring this affinity. On the other hand, scheduling decisions cannot be based solely on processor-cache affinity else other scheduling criteria, such as fairness, will be sacrificed. We show that only a small amount of affinity information needs to be maintained for each task, and demonstrate the importance of having a policy that adapts its behavior to changes in system load. Given the insights provided by our analysis, we develop a variety of practical scheduling policies ranging from simple management of local queues to augmenting a priority discipline with affinity information. \u00a9 1993 IEEE",
+        "citedby-count": "111",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60015481",
+            "afid": "60015481",
+            "affilname": "University of Washington",
+            "affiliation-city": "Seattle",
+            "affiliation-country": "United States"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60017366",
+            "afid": "60017366",
+            "affilname": "IBM Thomas J. Watson Research Center",
+            "affiliation-city": "Yorktown Heights",
+            "affiliation-country": "United States"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60028661",
+            "afid": "60028661",
+            "affilname": "UW College of Engineering",
+            "affiliation-city": "Seattle",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7006147882",
+            "authid": "7006147882",
+            "authname": "Squillante M.S.",
+            "surname": "Squillante",
+            "given-name": "Mark S.",
+            "initials": "M.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              },
+              {
+                "@_fa": "true",
+                "$": "60015481"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7006147882",
+            "authid": "7006147882",
+            "authname": "Squillante M.S.",
+            "surname": "Squillante",
+            "given-name": "Mark S.",
+            "initials": "M.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              },
+              {
+                "@_fa": "true",
+                "$": "60015481"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/24802384500",
+            "authid": "24802384500",
+            "authname": "Lazowska E.D.",
+            "surname": "Lazowska",
+            "given-name": "Edward D.",
+            "initials": "E.D.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60028661"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Cache | models | performance analysis | queueing network | scheduling | shared-memory multiprocessors",
+        "source-id": "26098",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0001197768"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0001197768?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0001197768&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0001197768&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-S0743731583710701"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0001197768",
+        "dc:identifier": "SCOPUS_ID:0001197768",
+        "eid": "2-s2.0-0001197768",
+        "dc:title": "TAM - A compiler controlled threaded abstract machine",
+        "dc:creator": "Culler D.E.",
+        "prism:publicationName": "Journal of Parallel and Distributed Computing",
+        "prism:issn": "07437315",
+        "prism:volume": "18",
+        "prism:issueIdentifier": "3",
+        "prism:pageRange": "347-370",
+        "prism:coverDate": "1993-01-01",
+        "prism:coverDisplayDate": "July 1993",
+        "prism:doi": "10.1006/jpdc.1993.1070",
+        "pii": "S0743731583710701",
+        "dc:description": "The Threaded Abstract Machine (TAM) refines dataflow execution models to address the critical constraints that modern parallel architectures place on the compilation of general-purpose parallel programming languages. TAM defines a self-scheduled machine language of parallel threads, which provides a path from data-flow-graph program representations to conventional control flow. The most important feature of TAM is the way it exposes the interaction between the handling of asynchronous message events, the scheduling of computation, and the utilization of the storage hierarchy. This paper provides a complete description of TAM and codifies the model in terms of a pseudo machine language TL0. Issues in compilation from a high level parallel language to TL0 are discussed in general and specifically in regard to the Id90 language. The implementation of TL0 on the CM-5 multiprocessor is explained in detail. Using this implementation, a cost model is developed for the various TAM primitives. The TAM approach is evaluated on sizable Id90 programs on a 64 processor system. The scheduling hierarchy of quanta and threads is shown to provide substantial locality while tolerating long latencies. This allows the average thread scheduling cost to be extremely low. \u00a9 1993 Academic Press, Inc.",
+        "citedby-count": "75",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60121438",
+            "afid": "60121438",
+            "affilname": "Department of Electrical Engineering and Computer Sciences",
+            "affiliation-city": "Berkeley",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "4"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7004874505",
+            "authid": "7004874505",
+            "authname": "Culler D.E.",
+            "surname": "Culler",
+            "given-name": "David E.",
+            "initials": "D.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60121438"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57203428155",
+            "authid": "57203428155",
+            "authname": "Goldstein S.C.",
+            "surname": "Goldstein",
+            "given-name": "Seth Copen",
+            "initials": "S.C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60121438"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7003529515",
+            "authid": "7003529515",
+            "authname": "Schauser K.E.",
+            "surname": "Schauser",
+            "given-name": "Klaus Erik",
+            "initials": "K.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60121438"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/56155196100",
+            "authid": "56155196100",
+            "authname": "von Eicken T.",
+            "surname": "von Eicken",
+            "given-name": "Thorsten",
+            "initials": "T.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60121438"
+              }
+            ]
+          }
+        ],
+        "source-id": "25621",
+        "openaccess": "2",
+        "openaccessFlag": false,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "repository"
+            },
+            {
+              "$": "repositoryam"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Green"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026976166"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026976166?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0026976166&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0026976166&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0026976166",
+        "dc:identifier": "SCOPUS_ID:0026976166",
+        "eid": "2-s2.0-0026976166",
+        "dc:title": "Controlling CPU allocations in UNIX systems",
+        "dc:creator": "Hellerstein J.L.",
+        "prism:publicationName": "Cmg Proceedings",
+        "prism:pageRange": "303-313",
+        "prism:coverDate": "1992-12-01",
+        "prism:coverDisplayDate": "1992",
+        "dc:description": "Employing UNIX systems in production environments requires controlling resource allocations so as to achieve service level objectives. For engineering and scientific workloads, these objectives are often expressed as service rates, such as application A should receive 50% of the central processing unit. In most UNIX systems, the only way to control CPU usage is by adjusting nice-values, a perprocess (task) tuning knob; unfortunately, the relationship between nice-values and process service rates has been poorly understood. This paper develops an analytic model that relates service rate objectives for compute-bound processes to nice-values and three scheduler parameters: R (the rate at which priority increases for each quantum of CPU consumed), D (the decay factor), and T (the number of quanta that expire before CPU usages are decayed); the model is evaluated using measurements of a workstation running IBM's Advanced Interactive Executive (AIX) 3.I Operating System. Based on the model, we develop an algorithm for calculating nice-values that achieve service rate objectives for compute-bound processes. Experiments conducted on a production AIX 3.1 system suggest that our algorithm works well in practice.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60017366",
+            "afid": "60017366",
+            "affilname": "IBM Thomas J. Watson Research Center",
+            "affiliation-city": "Yorktown Heights",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57219106617",
+            "authid": "57219106617",
+            "authname": "Hellerstein J.L.",
+            "surname": "Hellerstein",
+            "given-name": "Joseph L.",
+            "initials": "J.L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              }
+            ]
+          }
+        ],
+        "source-id": "78219",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85153846340"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85153846340?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85153846340&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85153846340&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85153846340",
+        "dc:identifier": "SCOPUS_ID:85153846340",
+        "eid": "2-s2.0-85153846340",
+        "dc:title": "Controlling CPU Allocations in UNIX\u2122 Systems",
+        "dc:creator": "Hellerstein J.L.",
+        "prism:publicationName": "18th International Computer Measurement Group Conference Cmg 1992",
+        "prism:pageRange": "303-313",
+        "prism:coverDate": "1992-01-01",
+        "prism:coverDisplayDate": "1992",
+        "dc:description": "Employing UNIX\u2122 systems' in production environments requires controlling resource allocations so as to achieve service level objectives. For engineering and scientific workloads, these objectives are often expressed as service rates, such as application A should receive 50% of the central processing unit. In most UNIX systems, the only way to control CPU usage is by adjusting nice-values, a per-process (task) tuning knob; unfortunately, the relationship between nice-values and process service rates has been poorly understood. This paper develops an analytic model that relates service rate objectives for compute-bound processes to nice-values and three scheduler parameters: R (the rate at which priority increases for each quantum of CPU consumed), D (the decay factor), and T(the number of quanta that expire before CPU usages are decayed); the model is evaluated using measurements of a workstation running IBM's Advanced Interactive Executive (AIX) 3.1 Operating System. Based on the model, we develop an algorithm for calculating nice-values that achieve service rate objectives for compute-bound processes. Experiments conducted on a production AIX 3.1 system suggest that our algorithm works well in practice.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60017366",
+            "afid": "60017366",
+            "affilname": "IBM Thomas J. Watson Research Center",
+            "affiliation-city": "Yorktown Heights",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57219106617",
+            "authid": "57219106617",
+            "authname": "Hellerstein J.L.",
+            "surname": "Hellerstein",
+            "given-name": "Joseph L.",
+            "initials": "J.L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              }
+            ]
+          }
+        ],
+        "source-id": "21101149032",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85068124275"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85068124275?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85068124275&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85068124275&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85068124275",
+        "dc:identifier": "SCOPUS_ID:85068124275",
+        "eid": "2-s2.0-85068124275",
+        "dc:title": "Linear logic for generalized quantum mechanics",
+        "dc:creator": "Pratt V.",
+        "prism:publicationName": "Proceedings of the Workshop on Physics and Computation Physcomp 1992",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[0818634200, 9780818634208]"
+          }
+        ],
+        "prism:pageRange": "166-180",
+        "prism:coverDate": "1992-01-01",
+        "prism:coverDisplayDate": "1992",
+        "prism:doi": "10.1109/PHYCMP.1992.615518",
+        "dc:description": "Quantum logicisstatic, describing automata having uncertain states but no state transitions and no Heisenberg uncertainty tradeoff. We cast Girard's linear logic in the role of a dynamic quantum logic, regarded as an extension of quantum logic with time nonstandardly interpreted over a domain of linear automata and their dual linear schedules. In this extension the uncertainty tradeoff emerges via the \"structure veil. \" When VLSl shrinks to where quantum effects are felt, their computer-aided design systems may benefit from such logics of computational behavior having a strong connection to quantum mechanics.",
+        "citedby-count": "19",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60141508",
+            "afid": "60141508",
+            "affilname": "Stanford Engineering",
+            "affiliation-city": "Stanford",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7006357853",
+            "authid": "7006357853",
+            "authname": "Pratt V.",
+            "surname": "Pratt",
+            "given-name": "V.",
+            "initials": "V.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60141508"
+              }
+            ]
+          }
+        ],
+        "article-number": "615518",
+        "source-id": "21100914182",
+        "fund-acr": "ONR",
+        "fund-no": "N00014-92-J-1974",
+        "fund-sponsor": "Office of Naval Research",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85005943820"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85005943820?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85005943820&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85005943820&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85005943820",
+        "dc:identifier": "SCOPUS_ID:85005943820",
+        "eid": "2-s2.0-85005943820",
+        "dc:title": "Propulsion system failure analysis - a methodology",
+        "dc:creator": "Biggs R.E.",
+        "prism:publicationName": "AIAA ASME SAE ASEE 28th Joint Propulsion Conference and Exhibit 1992",
+        "prism:pageRange": null,
+        "prism:coverDate": "1992-01-01",
+        "prism:coverDisplayDate": "1992",
+        "prism:doi": "10.2514/6.1992-3796",
+        "dc:description": "Development testing of a new propulsion system is generally planned around the demonstration that the system will provide the required performance throughout the range of expected interfacing variables. Inevitably, during this process, failures occur, and usually when least expected. These failures are viewed by enlightened management with mixed feelings. The failure itself is, of course, a temporary disaster to the program. When a major incident occurs in a typical large rocket engine program, the loss of the test article and the resulting schedule delays could easily reach a cost of many millions of dollars. On the brighter side, however, these failures provide quantum jumps in system reliability because of the resulting redesign for previously unexpected failure modes. When a major failure occurs, the test program is usually forestalled until the cause is understood and appropriate action is taken to prevent a recurrence. During this time, program management's paramount concern is to return the program to normalcy as soon as possible, with the sale resumption of testing being top priority. It is important that this be done as expeditiously as possible while still enabling management visibility into the process so that confidence in the final result is enhanced. This discussion proposes a time proven methodology for accomplishing that goal with techniques and guidelines developed during decades of failure investigations on large rocket engine programs. Time saving steps are detailed from the first immediate actions following the incident through the final conclusion. Guidelines are presented on how to organize and control a failure analysis team, conduct an adequately thorough investigation, and arrive at rational short term and long term corrective actions. Examples are taken from historical failure investigations to demonstrate how these guidelines have been used.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60003537",
+            "afid": "60003537",
+            "affilname": "Rockwell International",
+            "affiliation-city": "Canoga Park",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57192376945",
+            "authid": "57192376945",
+            "authname": "Biggs R.E.",
+            "surname": "Biggs",
+            "given-name": "R. E.",
+            "initials": "R.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60003537"
+              }
+            ]
+          }
+        ],
+        "article-number": "AIAA 92-3796",
+        "source-id": "21100788700",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/4243762082"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/4243762082?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=4243762082&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=4243762082&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-092056329290021J"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/4243762082",
+        "dc:identifier": "SCOPUS_ID:4243762082",
+        "eid": "2-s2.0-4243762082",
+        "dc:title": "Weyl particles, weak interactions & origin of geometry",
+        "dc:creator": "Bech Nielsen H.",
+        "prism:publicationName": "Nuclear Physics B Proceedings Supplements",
+        "prism:issn": "09205632",
+        "prism:volume": "29",
+        "prism:issueIdentifier": "2-3",
+        "prism:pageRange": "200-246",
+        "prism:coverDate": "1992-01-01",
+        "prism:coverDisplayDate": "December 1992",
+        "prism:doi": "10.1016/0920-5632(92)90021-J",
+        "pii": "092056329290021J",
+        "dc:description": "This paper consists of two parts, which both treat questions related to Weyl particles. The first part states that the difficulties in regularizing Weyl fermion theories, e.g. by putting them on the lattice, imply that it becomes troublesome even to imagine how eventually a correct \"theory of everything\" supposed to be finite and with exact gauge symmetry could possibly function. The most promising scenario is that there exists at the fundamental scale some higher order, say four fermion, terms in the action, which can produce the non-converservation needed of those global currents in the Standard Model which shall have anomalies according to calculations in the renormalized theory. A priori it seems, however, that a miracle is almost needed to make the non-conservation of these charges match exactly with that required by the anomaly calculations, since higher order terms usually give rise to divergences of the currents of quite a different form from the expression for the anomalies. It is suggested that there is at first a mystery and an understanding of how to solve it might lead to great progress in understanding small distance physics. Superstrings seem to be able to do the seemingly very difficult job. How can they manage? In the second part of the article we investigate the idea that we have 3+1 dimensions, because the Weyl equation in precisely 3+1 dimensions can be considered the most general linear equation with a Hermitean operator for a two component field. We presume that this coincidence of the experimental dimension of space time with that for the \"especially stable\" Weyl equation is not an accident and we put up a (speculative) pregeometrical model implementing this fact. The topology and manifold properties of space time in this model are essentially inherited from the corresponding properties of the phase space of the fermions. In fact a very general, rather random, analytical mechanical model with some extra quantum degrees of freedom represents a fermion. We would say that the investigation is encouraging for the existence of an explanation of geometry along the line of the Weyl equation. The great significance of the chiral fermions makes the trouble of putting them on the lattice or some other regularization very embarrassing not only for lattice computer work, but also for Nature itself! \u00a9 1992.",
+        "citedby-count": "12",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60017041",
+            "afid": "60017041",
+            "affilname": "Niels Bohr Institutet",
+            "affiliation-city": "Copenhagen",
+            "affiliation-country": "Denmark"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/24433646200",
+            "authid": "24433646200",
+            "authname": "Bech Nielsen H.",
+            "surname": "Bech Nielsen",
+            "given-name": "Holger",
+            "initials": "H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017041"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/24310261400",
+            "authid": "24310261400",
+            "authname": "Erik Rugh S.",
+            "surname": "Erik Rugh",
+            "given-name": "Svend",
+            "initials": "S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017041"
+              }
+            ]
+          }
+        ],
+        "source-id": "29087",
+        "fund-acr": "FNU, DFF",
+        "fund-sponsor": "Natur og Univers, Det Frie Forskningsr\u00e5d",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/38249016038"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/38249016038?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=38249016038&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=38249016038&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-095605219290092W"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/38249016038",
+        "dc:identifier": "SCOPUS_ID:38249016038",
+        "eid": "2-s2.0-38249016038",
+        "dc:title": "Engineering simulations on high performance computers",
+        "dc:creator": "Dosanjh S.",
+        "prism:publicationName": "Computing Systems in Engineering",
+        "prism:issn": "09560521",
+        "prism:volume": "3",
+        "prism:issueIdentifier": "1-4",
+        "prism:pageRange": "33-42",
+        "prism:coverDate": "1992-01-01",
+        "prism:coverDisplayDate": "1992",
+        "prism:doi": "10.1016/0956-0521(92)90092-W",
+        "pii": "0956-0521(92)90092-W",
+        "dc:description": "Massively parallel (MP) computers provide increased capabilities for a wide range of engineering and physics simulations. High performance computing applications include quantum mechanics for materials modeling, charged particle beams for accelerator design, and computational fluid dynamics for global climate change. Progress in these areas required the development of scalable applications software as well as new mathematical methods and algorithms for parallel computers. This paper reviews recent work at Sandia that enables large-scale engineering simulations on MP computers. Important contributions include the development of iterative and direct solvers for sparse systems of linear equations, an automated meshing algorithm for finite elements, load balancing methods for mapping a computational grid to an array of processors, as well as scalable structural mechanics, computational fluid dynamics, and shock physics models. \u00a9 1992.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60007843",
+            "afid": "60007843",
+            "affilname": "Sandia National Laboratories, New Mexico",
+            "affiliation-city": "Albuquerque",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/36841818200",
+            "authid": "36841818200",
+            "authname": "Dosanjh S.",
+            "surname": "Dosanjh",
+            "given-name": "S. S.",
+            "initials": "S.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60007843"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/36943866400",
+            "authid": "36943866400",
+            "authname": "Benner R.",
+            "surname": "Benner",
+            "given-name": "R. E.",
+            "initials": "R.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60007843"
+              }
+            ]
+          }
+        ],
+        "source-id": "74328",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026925878"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026925878?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0026925878&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0026925878&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0026925878",
+        "dc:identifier": "SCOPUS_ID:0026925878",
+        "eid": "2-s2.0-0026925878",
+        "dc:title": "Optimal Partitioning of Cache Memory",
+        "dc:creator": "Stone H.S.",
+        "prism:publicationName": "IEEE Transactions on Computers",
+        "prism:issn": "00189340",
+        "prism:volume": "41",
+        "prism:issueIdentifier": "9",
+        "prism:pageRange": "1054-1068",
+        "prism:coverDate": "1992-01-01",
+        "prism:coverDisplayDate": "September 1992",
+        "prism:doi": "10.1109/12.165388",
+        "dc:description": "This paper develops a model for studying the optimal allocation of cache memory among two or more competing processes. It uses this model to show that, for the examples studied, the least recently used (LRU) replacement strategy produces cache allocations that are very close to optimal. The optimal fixed allocation of cache among two or more processes is an allocation for which the miss-rate derivative with respect to cache size is equal for all processes. The paper also investigates the transient in cache allocation that occurs when program behavior changes, and shows that LRU replacement moves quickly toward the steady-state allocation if it is far from optimal, but converges slowly as the allocation approaches the steady-state allocation. It describes an efficient combinatorial algorithm for determining the optimal steady-state allocation, which, in theory, could be used to reduce the length of the transient. The algorithm generalizes to multilevel cache memories. For multiprogrammed systems, the paper describes a cache-replacement policy better than LRU replacement. The policy increases the memory available to the running process until the allocation reaches a threshold time that depends both on remaining quantum time and the marginal reduction in miss rate due to an increase in cache allocation. Beyond the threshold time, the replacement policy does not increase the cache memory allocated to the running process. For all of the questions studied in this paper, the examples shown here illustrate near-optimal performance of LRU replacement, but in the absence of a bound on near optimality the question remains open whether or not LRU replacement is near-optimal in all situations likely to arise in practice. \u00a9 1992 IEEE",
+        "citedby-count": "140",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60017366",
+            "afid": "60017366",
+            "affilname": "IBM Thomas J. Watson Research Center",
+            "affiliation-city": "Yorktown Heights",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "3"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7202564300",
+            "authid": "7202564300",
+            "authname": "Stone H.S.",
+            "surname": "Stone",
+            "given-name": "Harold S.",
+            "initials": "H.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57213800922",
+            "authid": "57213800922",
+            "authname": "Turek J.",
+            "surname": "Turek",
+            "given-name": "John",
+            "initials": "J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7403565732",
+            "authid": "7403565732",
+            "authname": "Wolf J.L.",
+            "surname": "Wolf",
+            "given-name": "Joel L.",
+            "initials": "J.L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017366"
+              }
+            ]
+          }
+        ],
+        "source-id": "25033",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85055980553"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85055980553?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85055980553&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85055980553&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85055980553",
+        "dc:identifier": "SCOPUS_ID:85055980553",
+        "eid": "2-s2.0-85055980553",
+        "dc:title": "Safety management in drilling operations",
+        "dc:creator": "Durrant J.H.",
+        "prism:publicationName": "Society of Petroleum Engineers SPE Asia Pacific Conference Apc 1991",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[9781555635190]"
+          }
+        ],
+        "prism:pageRange": "577-583",
+        "prism:coverDate": "1991-01-01",
+        "prism:coverDisplayDate": "1991",
+        "prism:doi": "10.2523/23006-ms",
+        "dc:description": "This paper discusses safety management in drilling operations both as a general philosophy and specifically as adopted by Atwood Oceanics Australia. The paper highlights the need for a structured safety management plan and shows the positive impact such a plan can have on the drilling operation. It is probably appropriate to define Safety Management at the outset to better understand the concept. Although it is something of an imprecise discipline, it can perhaps best be described in these terms: An effective safety management system is designed to reduce or eliminate all aspects of accidental loss in order to maximise the resources of the organisation. This is achieved through goal setting, planning, organising, staffing and controlling. As such, safety is managed like any other company function. Clearly, some questions spring to mind! Why is it necessary? What's wrong with the way it is presently carried out? How much will it cost? Will it be worthwhile? There are a number of reasons to focus on safety management - chief among them should be the very real concern for the pain and suffering of those who are unfortunate enough to be injured, maimed or even killed. In industry today, it should be the position of management that the injury, maiming or death of people in the workplace is absolutely intolerable. The unfortunate reality - as any Safety Consultant will tell you - is somewhat less altruistic. Many businesses pay lip service to the principle of safety in the workplace but are ultimately more concerned with a perception of its cost. The practical response to this is that good safety management is essential, not only from a humanitarian viewpoint, but as a sound business principle as well. To better understand this, we should examine the statistical correlation between the incidence of serious or disabling injuries, minor injuries, property damage and \"near-miss\" type accidents. This relationship was established by Frank Bird in 1969, the then Director of Engineering Services with the Insurance Company of North America. Bird undertook an analysis of 1,753,498 accidents reported by 297 co-operating companies. These companies represented 21 different industrial groups, employing 1,750,000 employees who worked over 3 billion man-hours during the exposure period analysed. The ratios revealed by the study are illustrated in Figure 1 and although the numbers have been rounded off, the ratios are correct. Interestingly, the relationship is constant across industry and is equally valid for low risk occupations. Using these data, it can readily be seen that any increase in the incidence of minor injuries will have a proportional increase in serious or disabling injuries and an exponential increase in property damage and near-misses. It's important to remember that the base of the iceberg is largely invisible. These are the near-misses that go unreported for the most part because no one was hurt and there was no visible damage incurred. For this reason, management is often unaware of their existence. What can be seen is the tip of the iceberg, but this is not to say that the base does not exist. An illustration of this is a scenario where a man is working in the derrick and he drops a spanner. The odds are that the spanner will hit the drill floor without injuring anyone or inflicting equipment damage. Would there be an investigation of the incident? Will management even know about it? Odds of 20:1 say that some equipment damage will occur but no-one is hurt. There is a very good chance that management won't be aware of this incident either, unless the damage is significant. It's 60:1 that the spanner will ricochet off the floor and injure a worker, and it's 600:1 that someone will be seriously injured or killed. The point is that most investigations are of incidents involving injury to personnel, but that is only the tip of the iceberg! To the contractor this means a large financial exposure! In the first instance, damage to equipment and equipment failures lead to dramatic increases in repair and maintenance costs; they may even lead to rig down-time. A poor accident record initially leads to higher insurance premiums. In the second instance it will increase exposure to common law Claims for damages by injured personnel. This in turn leads to yet higher insurance premiums in an ever-increasing spiral and, if not checked, a company may become uninsurable or forced out of business. Of course, along the way, a poor safety record may not be acceptable to, nor tolerated by, potential clients. This does not address the human aspect - the impact on employees and their families, morale and productivity - which results from poor safety management. Poor safety management can lead to the perception that safety is a secondary consideration. Every incident, from near-miss to worse, has both a psychological effect as well as being a direct productivity loss. Against these negative effects of poor Safety Management, examination of the positive aspects of good Safety Management may now be made. What's in it for us? The answer is savings, both in human suffering and in dollar terms, with benefits to employees and the company alike. This is achieved by reducing the financial burden of workers' compensation, personal accident insurance and damage to equipment. Exposure to litigation at common law, to rig down-time and to sanctions imposed by statutory authorities are also reduced. An example using workers' compensation insurance demonstrates how this can work. In Australia, the setting of premiums for workers' compensation insurance varies from State to State, but generally it is based upon a publishing called the Gazetted Rate. Each year, a government committee sets and publishes the Gazetted Rate for various industries. This rate is based upon statistical information gathered over the preceding year and is expressed in terms of a percentage of payroll. The gazetted rate is an arbitrary figure and it represents a datum for \"approved\" insurers (often another government instrumentality) for calculating premiums. It can vary between 0.7% for office workers to 22.6% for shipyards. Oil Borers (Drilling Contractors) for the year 1990 - 91 are gazetted at 9.89% (in Western Australia.) Individual companies may then negotiate workers' compensation insurance around the gazetted rate and, according to their particular statistical performance, may achieve a discount or have a penalty imposed. It is in this area that performance counts. The discount/penalty rate varies from state to state but 50% either way is not inappropriate in most. As stated, the system varies between the States but they are all performance driven and the end result is very similar. It is possible to demonstrate what is achievable by comparing two hypothetical offshore drilling contractors, using the following assumptions: \u2022 Gazetted rate of 9% \u2022 Each contractor employs 100 people \u2022 Each contractor has a payroll of $9 million per annum. It therefore follows that the gazetted workers' compensation premium would be approximately $810,000. Contractor A is able to achieve a 50% discount on the gazetted rate because he has an excellent track record. Contractor B, on the other hand, has a poor claims record and has a 50% penalty imposed upon him. The difference is $810,000 or, translated into dayrate, $2,220. Contractor A therefore has a substantial advantage. While workers' compensation is not the be-all and end-all of safety management, it is a highly visible element and a quick and useful method in identifying cost advantages. Other loss control factors such as equipment damage, rig down-time, medevacs, sanctions applied by regulatory bodies, client relations or common law suits arising out of injury must also be taken into consideration. While it is distorted somewhat by the levels of drilling activity, the gazetted rate is a useful indicator to compare ourselves with other industries. Illustrated at Figure 2 is a random sample of gazetted rates for various industries in Western Australia. As one may expect, the more sedentary occupations have little exposure while premiums for shipyards and structural engineers are almost a quarter of payroll. Clearly, there is tremendous scope for improvement in the latter. Atwood Oceanics has been aware of the need to reduce accidents in the workplace for some time and has taken positive steps toward this goal. Statistical information is collected from the rigs, collated and disseminated as part of an active campaign to reduce lost-time injury. The Company has also embarked on an extensive skills and safety training campaign. The aim of this campaign is to raise the level of safety awareness within the Company and impart a positive attitude to the workforce toward the elimination of accidents in the workplace. In short, Atwood aims to produce a strong sense of teamwork in the workforce where individuals assume responsibility not only for their own safety but also that of their workmates. This is called this \"my brother's keeper\". Operators have given support and encouragement either individually or through their core organisation APEA. The Company also uses internal safety bulletins and safety meetings as forums for the spread of information on specific accidents, hazards or dangerous work practices which may have been identified. Statistical data are used in the identification of injuries with the greatest rate of recurrence and those likely to attract the greatest amount of lost time. For example, in the first instance the most recurrent injury was found to be foreign bodies in the eye. This has resulted in safety glasses becoming mandatory on all rigs and the success of that campaign has been gratifying. Across the Company, there has been a 85% drop in the incidence of foreign bodies in the eye. In the second instance, not surprisingly, soft tissue injury is the greatest cause of lost time in the Company. In other words, injured backs, twisted knees, turned ankles, tom muscles, rotator cuff and similar injuries. This is a more complex problem, not confined to this Company, and which is being addressed by detailed Safety Management programmes. It is perhaps appropriate to examine some of the problems confronting the industry and begin with the working environment. A rig is a rich source of potential hazards. Some are listed here under generic subheadings: \u2022 Strain injuries \u2022 Impact injuries \u2022 Shear injuries \u2022 Crush injuries \u2022 Dangerous substance injuries \u2022 Poisonous/dangerous vapours \u2022 Burns \u2022 Drowning \u2022 Radiation \u2022 Explosion \u2022 Electrocution The fact is, in this industry there are not many kinds of risks to which there is not exposure, including major incidents and disasters already well documented and publicised elsewhere. The costs involved in accidents and injury are already exorbitant and they are increasing. In Australia and throughout the world generally, the industry is facing increasing government intervention and legislation, carrying with it significant penalties. In some instances, the requirement to retro-fit extra safety equipment and meet new legislative requirements with existing rigs is onerous. In Australia particularly, the laws governing workers' compensation and the provisions of Industry Awards are generous to the point where recipients have little incentive to return to the workforce. The right of workers to common law settlements has been the subject of substantial abuse. Insurers and the legal profession generally acknowledge that the incidence of fraud in common law cases is in excess of 50%. As both are making a healthy living from it there appears to be little incentive for them to support any change to the system. The fact is that court judgements of $250,000 against employers are commonplace and the legal profession acknowledges that, once initiated, it is extremely difficult for a contractor to successfully defend a common law suit. The issue becomes one of quantum, or amount, and the system is geared to damage control rather than defence. It doesn't take too many common law suits to have insurers sit up and take notice with penalties quickly applied to premiums. This is where Safety Management comes in. It is not the intention here to lecture on all the aspects of Safety Management but it is worthwhile outlining how Atwood Oceanics, specifically, is approaching the problem in Australia. The Company has adopted an Enhanced Safety Management programme or ESM. ESM comprises the eleven essential elements listed below: \u2022 Management Commitment and Accountability \u2022 Company Safety Policy \u2022 Line Responsibility \u2022 Professional Safety Advisors \u2022 Objectives \u2022 Standards \u2022 Training \u2022 Performance Monitoring \u2022 Verification \u2022 Accident Investigation \u2022 Motivation and Communication By looking at each of these in more detail we can see that. although these elements are generally common to any Safety Management plan, each is essential to the overall success of the programme.",
+        "citedby-count": "1",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/121550894",
+            "afid": "121550894",
+            "affilname": "Atwood Oceanics Australia Pty. Ltd.",
+            "affiliation-city": null,
+            "affiliation-country": "Australia"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7007133127",
+            "authid": "7007133127",
+            "authname": "Durrant J.H.",
+            "surname": "Durrant",
+            "given-name": "J. H.",
+            "initials": "J.H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "121550894"
+              }
+            ]
+          }
+        ],
+        "source-id": "21100884559",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84976670522"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/84976670522?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=84976670522&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=84976670522&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/84976670522",
+        "dc:identifier": "SCOPUS_ID:84976670522",
+        "eid": "2-s2.0-84976670522",
+        "dc:title": "The effects of multiprogramming on barrier synchronization",
+        "dc:creator": "Markatos E.",
+        "prism:publicationName": "Proceedings of the 3rd IEEE Symposium on Parallel and Distributed Processing 1991",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[0818623101, 9780818623103]"
+          }
+        ],
+        "prism:pageRange": "662-669",
+        "prism:coverDate": "1991-01-01",
+        "prism:coverDisplayDate": "1991",
+        "prism:doi": "10.1109/SPDP.1991.218199",
+        "dc:description": "One of the most common ways to share a multiprocessor among several applications is to give each application a set of dedicated processors. To ensure fairness, an application may receive fewer processors than it has processes. Unless an application can easily adjust the number of processes it employs during execution, several processes from the same application may have to share a processor. The authors quantify the performance penalty that arises when more than one process from the same application runs on a single processor of a NUMA (Non Uniform Memory Access) multiprocessor. They consider programs that use coarse-grain parallelism and barrier synchronization because they are particularly sensitive to multiprogramming. They quantify the impact on the performance of an application of quantum size, frequency of synchronization, and the type of barrier used. They conclude that dedicating processors to an application, even without migration or dynamic adjustment of the number of processes, is an effective scheduling policy for programs that synchronize frequently using barriers.",
+        "citedby-count": "13",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60152526",
+            "afid": "60152526",
+            "affilname": "Hajim School of Engineering and Applied Sciences",
+            "affiliation-city": "Rochester",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "5"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/35612273300",
+            "authid": "35612273300",
+            "authname": "Markatos E.",
+            "surname": "Markatos",
+            "given-name": "E.",
+            "initials": "E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60152526"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7003541578",
+            "authid": "7003541578",
+            "authname": "Crovella M.",
+            "surname": "Crovella",
+            "given-name": "M.",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60152526"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/55451765700",
+            "authid": "55451765700",
+            "authname": "Das P.",
+            "surname": "Das",
+            "given-name": "P.",
+            "initials": "P.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60152526"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57212558486",
+            "authid": "57212558486",
+            "authname": "Dubnicki C.",
+            "surname": "Dubnicki",
+            "given-name": "C.",
+            "initials": "C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60152526"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7006134096",
+            "authid": "7006134096",
+            "authname": "Leblanc T.",
+            "surname": "Leblanc",
+            "given-name": "T.",
+            "initials": "T.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60152526"
+              }
+            ]
+          }
+        ],
+        "article-number": "218199",
+        "source-id": "21100913126",
+        "fund-acr": "NSF",
+        "fund-no": "CCR-9005633",
+        "fund-sponsor": "National Science Foundation",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026373958"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026373958?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0026373958&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0026373958&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-001046559190019H"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0026373958",
+        "dc:identifier": "SCOPUS_ID:0026373958",
+        "eid": "2-s2.0-0026373958",
+        "dc:title": "Calculating real Delbr\u00fcck amplitudes on parallel processors",
+        "dc:creator": "Kahane S.",
+        "prism:publicationName": "Computer Physics Communications",
+        "prism:issn": "00104655",
+        "prism:volume": "67",
+        "prism:issueIdentifier": "2",
+        "prism:pageRange": "233-244",
+        "prism:coverDate": "1991-01-01",
+        "prism:coverDisplayDate": "December 1991",
+        "prism:doi": "10.1016/0010-4655(91)90019-H",
+        "pii": "001046559190019H",
+        "dc:description": "Calculation of the real Delbr\u00fcck scattering amplitudes is parallelized by concurent evaluation of 20 four-dimensional integrals. Two approaches were used: (a) a farm of master and workers tasks, and (b) the Cubix concept of parallelization. We discuss load balancing, timing and the efficiency of the implementation. \u00a9 1991.",
+        "citedby-count": "2",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60028915",
+            "afid": "60028915",
+            "affilname": "Nuclear Research Center-Negev",
+            "affiliation-city": "Beer-Sheva",
+            "affiliation-country": "Israel"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7003318299",
+            "authid": "7003318299",
+            "authname": "Kahane S.",
+            "surname": "Kahane",
+            "given-name": "Sylvian",
+            "initials": "S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60028915"
+              }
+            ]
+          }
+        ],
+        "source-id": "13184",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026225833"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0026225833?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0026225833&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0026225833&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-0166531691900617"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0026225833",
+        "dc:identifier": "SCOPUS_ID:0026225833",
+        "eid": "2-s2.0-0026225833",
+        "dc:title": "Mean waiting times in a general feedback queue with priorities",
+        "dc:creator": "Epema D.",
+        "prism:publicationName": "Performance Evaluation",
+        "prism:issn": "01665316",
+        "prism:volume": "13",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "45-58",
+        "prism:coverDate": "1991-01-01",
+        "prism:coverDisplayDate": "September 1991",
+        "prism:doi": "10.1016/0166-5316(91)90061-7",
+        "pii": "0166-5316(91)90061-7",
+        "dc:description": "A general single server time-sharing model with multiple queues and job classes, priorities and feedback is considered which includes head-of-the-line, preemptive, and round robin scheduling. In the model, there is a finite or countably infinite number K of queues and job classes. Jobs of class k arrive at queue k according to a Poisson process, and have a general service time distribution, i.e., disregarding the service discipline, this model is of type M/G/1. Jobs are served in passes, receiving a complete quantum of service on every pass, or their remaining service demand, if this is less. If a job completes its service demand during a pass, it leaves the system. Otherwise, it is fed back. Jobs are allowed m<inf>l</inf> passes in queue l, with quantum \u03b4<inf>lm</inf> in the mth pass, m = 1, ..., m<inf>l</inf>. After their m<inf>l</inf>th pass in queue l, they join the tail of queue l + 1. If K is finite, either m<inf>K</inf> or \u03b4<inf>K,m<inf>K</inf></inf> is infinite. Jobs in queue k\u2032 have priority over jobs in queue l\u2032, when k\u2032 < l\u2032. We consider the preemptive and nonpreemptive disciplines, and in both cases derive a system of linear equations in the mean waiting times of the job passes for all classes and queues, which we show to have a unique solution. \u00a9 1991.",
+        "citedby-count": "4",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60006288",
+            "afid": "60006288",
+            "affilname": "Delft University of Technology",
+            "affiliation-city": "Delft",
+            "affiliation-country": "Netherlands"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6602267208",
+            "authid": "6602267208",
+            "authname": "Epema D.",
+            "surname": "Epema",
+            "given-name": "D. H.J.",
+            "initials": "D.H.J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60006288"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "feedback | M/G/1 queue | mean waiting time | preemption | priorities",
+        "source-id": "22313",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0025901277"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0025901277?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0025901277&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0025901277&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0025901277",
+        "dc:identifier": "SCOPUS_ID:0025901277",
+        "eid": "2-s2.0-0025901277",
+        "dc:title": "Utilizing scalar electromagnetics to tap vacuum energy",
+        "dc:creator": "Sweet F.",
+        "prism:publicationName": "Proceedings of the Intersociety Energy Conversion Engineering Conference",
+        "prism:issn": "0146955X",
+        "prism:volume": "4",
+        "prism:pageRange": "370-375",
+        "prism:coverDate": "1991-01-01",
+        "prism:coverDisplayDate": "1991",
+        "dc:description": "Based on E.T. Whittaker's previously unnoticed 1903-1904 papers which established a hidden bidirectional EM wave structure in a standing forcefield free scalar potential, a method of directly engineering the ambient potential of the vacuum has been developed and realized experimentally. Adding Whittaker's engineerable hidden variable theory to classical electromagnetics, quantum mechanics, and general relativity produces supersets of each discipline. These supersets are joined by the common Whittaker subset, producing a unified field theory that is engineerable and tested. By treating the nucleus of the atom as a pumped phase conjugate mirror, several working model energy units have been produced which excite and organize the local vacuum, increase the local virtual photon flux between local vacuum and nucleus, establish coherent self-oscillations between the local excited vacuum and the affected nuclei, utilize the self-oscillating standing wave for self-pumping of the nuclei/mirrors, introduce a very tiny signal wave to the mirrors, and output into an extenal load circuit a powerful, amplified, time-reserved phase conjugate replica wave at 60 Hertz frequency and nominal 120 volt sine wave power. Several models have been built, ranging from 6 watts early on to one of 5 kilkowatts. Both closed batteryless systems with damped positive feedback and open loop systems with battery-powered input have been successfully built. Open loop power gains of from 5 \u00d7 10<sup>4</sup> to 1.5 \u00d7 10<sup>6</sup> have been achieved. Antigravity experiments have also been successfully conducted where the weight of the unit was reduced by 90% in controlled experiments, with a signal wave input of 175 microwatts and an output of 1 kilowatt. The basic theory of the device is briefly explained and experimental results presented. In the demonstration session, a videotape of one operating open-loop unit with a 1.5 \u00d7 10<sup>6</sup> power gain is planned, as is the demonstration of an actual working model closed-loop system with a nominal rating of 500 watts, and without external power input of any kind. The units are solid state, with no moving parts. Each of them comprises a unique form of self-powered vacuum triode of extraordinary gain, where the cathode power and plate power are freely furnished by the vacuum, and only a small grid signal need be furnished either from an external power source or by clamped positive feedback from the device's output. The output is negative energy, and some of its unique characteristics are pointed out. Implications of the experimental application of the Sweet vacuum triode, the Bearden approach to the nucleus as a pumped phase conjugate mirror, and the unified field theory based on Whittaker's engineerable hidden variable scalar EM potential theory are also briefly addressed.",
+        "citedby-count": "4",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/100631614",
+            "afid": "100631614",
+            "affilname": "Association of Distinguished",
+            "affiliation-city": "Huntsville",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7004075874",
+            "authid": "7004075874",
+            "authname": "Sweet F.",
+            "surname": "Sweet",
+            "given-name": "Floyd",
+            "initials": "F.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "100631614"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7004853323",
+            "authid": "7004853323",
+            "authname": "Bearden T.",
+            "surname": "Bearden",
+            "given-name": "T. E.",
+            "initials": "T.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "100631614"
+              }
+            ]
+          }
+        ],
+        "source-id": "59829",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0025398901"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0025398901?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0025398901&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0025398901&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "full-text",
+            "@href": "https://api.elsevier.com/content/article/eid/1-s2.0-074373159090102U"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0025398901",
+        "dc:identifier": "SCOPUS_ID:0025398901",
+        "eid": "2-s2.0-0025398901",
+        "dc:title": "Scheduling and process migration in partitioned multiprocessors",
+        "dc:creator": "Gait J.",
+        "prism:publicationName": "Journal of Parallel and Distributed Computing",
+        "prism:issn": "07437315",
+        "prism:volume": "8",
+        "prism:issueIdentifier": "3",
+        "prism:pageRange": "274-279",
+        "prism:coverDate": "1990-01-01",
+        "prism:coverDisplayDate": "March 1990",
+        "prism:doi": "10.1016/0743-7315(90)90102-U",
+        "pii": "0743-7315(90)90102-U",
+        "dc:description": "A partitioned multiprocessor (PM) has a shared global bus and nonshared local memories. This paper studies a process scheduler, called the two-tier scheduler (TTS), for a PM. In a PM local scheduling amortizes the cost of loading processes in local memory. Global scheduling migrates processes to balance load. A tunable time quantum is adjusted so the average process completes execution on the processor on which it is first scheduled, and only relatively long lived processes are rescheduled globally. \u00a9 1990.",
+        "citedby-count": "6",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60020536",
+            "afid": "60020536",
+            "affilname": "Hewlett-Packard Inc.",
+            "affiliation-city": "Palo Alto",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7004683655",
+            "authid": "7004683655",
+            "authname": "Gait J.",
+            "surname": "Gait",
+            "given-name": "Jason",
+            "initials": "J.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60020536"
+              }
+            ]
+          }
+        ],
+        "source-id": "25621",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0025028629"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0025028629?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0025028629&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0025028629&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0025028629",
+        "dc:identifier": "SCOPUS_ID:0025028629",
+        "eid": "2-s2.0-0025028629",
+        "dc:title": "Deming prize process at FPL",
+        "dc:creator": "Amon V.",
+        "prism:publicationName": "Annual Quality Congress Transactions",
+        "prism:volume": "44",
+        "prism:pageRange": "10-15",
+        "prism:coverDate": "1990-01-01",
+        "prism:coverDisplayDate": "1990",
+        "dc:description": "The Deming Prize is awarded by the Union of Japanese Scientists and Engineers (JUSE) to companies that successfully apply Total Quality Control (TQC) based on Statistical Quality Control (SQC). Companies that apply for the Deming Prize experience an acceleration of TQC implementation, which results in a quantum leap in quality improvement. To date, Florida Power & Light Company (FPL) is the only overseas company to apply for and receive this prize. The first step of the Deming Prize process requires companies to submit an application, which includes an outline of the company and a short summary of its TQC efforts. If the application is accepted by the Deming Prize committee, the company then prepares and submits extensive documentation of its TQC efforts, known as the Description of Quality Control Practices. After reviewing this documentation the committee informs the applying company if it is eligible to stand for the on-site examination. The on-site examination consists of three parts: Schedule A, Schedule B and the Executive Session. Schedule A is the company-initiated portion of the examination, during which unit executives provide an outline of their organization and an introduction of their approach to TQC. The purpose is to better acquaint the examiners with the way the company's business is conducted and the overall effects of TQC. Schedule B is the examiner-initiated portion of the examination.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60017589",
+            "afid": "60017589",
+            "affilname": "Florida Power & Light Company",
+            "affiliation-city": "Miami",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6507558771",
+            "authid": "6507558771",
+            "authname": "Amon V.",
+            "surname": "Amon",
+            "given-name": "Vicki N.",
+            "initials": "V.N.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017589"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6504782534",
+            "authid": "6504782534",
+            "authname": "Mogollon-Seemer M.",
+            "surname": "Mogollon-Seemer",
+            "given-name": "Maria T.",
+            "initials": "M.T.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60017589"
+              }
+            ]
+          }
+        ],
+        "source-id": "81317",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0010581830"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0010581830?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0010581830&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0010581830&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0010581830",
+        "dc:identifier": "SCOPUS_ID:0010581830",
+        "eid": "2-s2.0-0010581830",
+        "dc:title": "Low temperature multi-alkali photocathode processing technique for sealed intensified ccd tubes",
+        "dc:creator": "Doliber D.L.",
+        "prism:publicationName": "Proceedings of SPIE the International Society for Optical Engineering",
+        "prism:issn": "0277786X",
+        "prism:eIssn": "1996756X",
+        "prism:volume": "1158",
+        "prism:pageRange": "277-289",
+        "prism:coverDate": "1989-12-28",
+        "prism:coverDisplayDate": "28 December 1989",
+        "prism:doi": "10.1117/12.962550",
+        "dc:description": "We have developed an intensified charge-coupled device (CCD) bialkali photocathode image tube, based on the incorporation of a thinned backside-illuminated CCD as the target anode of a Hubble Space Telescope design Digicon tube. The delicate construction of the CCD target required development of a special low temperature (<230\u00b0C) processing schedule. The technique required to desorb all gasses, process a visual photocathode with adequate quantum efficiency and still remain within the time/temperature constraints dictated by the CCD is somewhat different than that employed for the typical multi-alkali photocathode tube fabrication. These techniques may be applicable to other types of complex design tubes where processing at >350\u00b0C is not possible. We discuss the specific approach we followed in developing this tube. \u00a9 SPIE.",
+        "citedby-count": "2",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60015916",
+            "afid": "60015916",
+            "affilname": "SAIC",
+            "affiliation-city": "San Diego",
+            "affiliation-country": "United States"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/123939122",
+            "afid": "123939122",
+            "affilname": "University of California",
+            "affiliation-city": "Red Bluff",
+            "affiliation-country": "United States"
+          },
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/116361699",
+            "afid": "116361699",
+            "affilname": "EGG Energy Measurements",
+            "affiliation-city": "San Diego",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "5"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6508108349",
+            "authid": "6508108349",
+            "authname": "Doliber D.L.",
+            "surname": "Doliber",
+            "given-name": "D. L.",
+            "initials": "D.L.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015916"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/36499104100",
+            "authid": "36499104100",
+            "authname": "Dozier E.E.",
+            "surname": "Dozier",
+            "given-name": "E. E.",
+            "initials": "E.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015916"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7004222030",
+            "authid": "7004222030",
+            "authname": "Beaver E.A.",
+            "surname": "Beaver",
+            "given-name": "E. A.",
+            "initials": "E.A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60015916"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6603282504",
+            "authid": "6603282504",
+            "authname": "Hier R.G.",
+            "surname": "Hier",
+            "given-name": "R. G.",
+            "initials": "R.G.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "123939122"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57206461021",
+            "authid": "57206461021",
+            "authname": "Wenzel H.",
+            "surname": "Wenzel",
+            "given-name": "H.",
+            "initials": "H.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "116361699"
+              }
+            ]
+          }
+        ],
+        "source-id": "40067",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024649004"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024649004?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0024649004&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0024649004&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0024649004",
+        "dc:identifier": "SCOPUS_ID:0024649004",
+        "eid": "2-s2.0-0024649004",
+        "dc:title": "Taking Concurrency Seriously (Position Paper)",
+        "dc:creator": "Herlihy M.",
+        "prism:publicationName": "ACM SIGPLAN Notices",
+        "prism:issn": "03621340",
+        "prism:eIssn": "15581160",
+        "prism:volume": "24",
+        "prism:issueIdentifier": "4",
+        "prism:pageRange": "32-33",
+        "prism:coverDate": "1989-09-26",
+        "prism:coverDisplayDate": "26 September 1989",
+        "prism:doi": "10.1145/67387.67393",
+        "dc:description": "I'd like to propose a challenge to language designers interested in concurrency: how well do your favorite constructs support highly-concurrent data structures? For example, consider a real-time system consisting of a pool of sensor and actuator processes that communicate via a priority queue in shared memory. Processes execute asynchronously. When a sensor process detects a condition requiring a response, it records the condition, assigns it a priority, and places the record in the queue. Whenever an actuator process becomes idle, it dequeues the highest priority item from the queue and takes appropriate action. The conventional way to prevent concurrent queue operations from interfering is to execute each operation as a critical section: only one process at a time is allowed to access the data structure. As long as one process is executing an operation, any other needing to access the queue must wait. Although this approach is widely used, it has significant drawbacks. It is not fault-tolerant. If one process unexpectedly halts in the middle of an operation, then other processes attempting to access the queue will wait forever. Although it may sometimes be possible to detect the failure and preempt the queue, such detection takes time, it may be unreliable, and it may be impossible to restore the data structure to a consistent state. Critical sections force faster processes to wait for slower processes. Such waiting may be particularly undesirable in heterogeneous architectures, where some processors may be much faster than others. For example, a fast actuator process should not have to remain idle whenever a much slower sensor process is enqueuing a new item. Such waiting is also undesirable if each processor is dedicated to a single process, where delaying a process means idling a valuable hardware resource. Similar concerns arise even in systems not subject to real-time demands or failures. For example, process execution speeds may vary considerably if processors are multiplexed among multiple processes. If a process executing in a critical region takes a page fault, exhausts its quantum, or is swapped out, then other runnable processes needing to use that resource will be unable to make progress. An implementation of a concurrent object is wait-free if it guarantees that any process will complete any operation within a fixed number of steps, independent of the level of contention and the execution speeds of the other processes. To construct a wait-free implementation of the shared priority queue, we must break each enqueue or dequeue operation into a non-atomic sequence of atomic steps, where each atomic step is a primitive operation directly supported by the hardware, such as read, write, or fetch-and-add. To show that such an implementation is correct. It is necessary to show that 1989 each operation's sequence of primitive steps has the desired effect (e.g., enqueuing or dequeuing an item) regardless of how it is interleaved with other concurrent operations, and (2) that each operation terminates within a fixed number of steps regardless of variations in speed (including arbitrary delay) of other processes. Support for wait-free synchronization requires genuinely new language constructs, not just variations on conventional approaches such as semaphores, monitors, tasks, or message-passing. I don't know what these constructs look like, but in this position paper, I would like to suggest some research directions that could lead, directly or indirectly, to progress in this area. We need to keep up with work in algorithms. To pick just one example, we now know that certain kinds of wait-free synchronization, e.g., implementing a FIFO queue from read/write registers, require randomized protocols in which processes flip coins to choose their next steps [3, 1]. The implications of such results for language design remain unclear, but suggestive. We also need to pay more attention to specification. Although transaction serializability has become widely accepted as the basic correctness condition for databases and certain distributed systems, identifying analogous properties for concurrent objects remains an active area of research [2]. \u00a9 1989, ACM. All rights reserved.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60027950",
+            "afid": "60027950",
+            "affilname": "Carnegie Mellon University",
+            "affiliation-city": "Pittsburgh",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7005047001",
+            "authid": "7005047001",
+            "authname": "Herlihy M.",
+            "surname": "Herlihy",
+            "given-name": "M.",
+            "initials": "M.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60027950"
+              }
+            ]
+          }
+        ],
+        "source-id": "35995",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024037947"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024037947?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0024037947&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0024037947&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0024037947",
+        "dc:identifier": "SCOPUS_ID:0024037947",
+        "eid": "2-s2.0-0024037947",
+        "dc:title": "Systems with hidden service under heavy load. II",
+        "dc:creator": "Afanas'yev B.",
+        "prism:publicationName": "Soviet Journal of Computer and Systems Sciences",
+        "prism:issn": "08824002",
+        "prism:volume": "26",
+        "prism:issueIdentifier": "4",
+        "prism:pageRange": "14-19",
+        "prism:coverDate": "1988-07-01",
+        "prism:coverDisplayDate": "July 1988",
+        "dc:description": "A queueing system which consists of a single device which accepts a flow of orders is examined. An order leaves the system at the end of some random time interval which is independent of the service process and which starts at the instant of order arrival. The serving device allocates some random time, a service quantum, to serving each order. A random-choice discipline in which the next order to be served is chosen, upon the termination of a service quantum, equiprobably from all the orders in the system, is examined. Two modifications of this discipline for heavy load are investigated. Limit distributions of the number of times an order that enters the system in a stationary regime gets to the device and the characteristic functions of the sojourn time at the serving device are obtained for these two modifications.",
+        "citedby-count": "0",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6506701262",
+            "authid": "6506701262",
+            "authname": "Afanas'yev B.",
+            "surname": "Afanas'yev",
+            "given-name": "B. A.",
+            "initials": "B.A."
+          }
+        ],
+        "source-id": "63540",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024031797"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024031797?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0024031797&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0024031797&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0024031797",
+        "dc:identifier": "SCOPUS_ID:0024031797",
+        "eid": "2-s2.0-0024031797",
+        "dc:title": "Self-timing programs and the quantum scheduler",
+        "dc:creator": "Guthery S.",
+        "prism:publicationName": "Communications of the ACM",
+        "prism:issn": "00010782",
+        "prism:eIssn": "15577317",
+        "prism:volume": "31",
+        "prism:issueIdentifier": "6",
+        "prism:pageRange": "696-702",
+        "prism:coverDate": "1988-06-01",
+        "prism:coverDisplayDate": "1 June 1988",
+        "prism:doi": "10.1145/62959.62966",
+        "dc:description": "Using an internally generated program clock in conjunction with a quantum scheduler creates self-timing programs that are useful in building deterministic computer systems. \u00a9 1988, ACM. All rights reserved.",
+        "citedby-count": "2",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60074308",
+            "afid": "60074308",
+            "affilname": "Schlumberger Limited",
+            "affiliation-city": "Sugar Land",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6603369155",
+            "authid": "6603369155",
+            "authname": "Guthery S.",
+            "surname": "Guthery",
+            "given-name": "Scott B.",
+            "initials": "S.B.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60074308"
+              }
+            ]
+          }
+        ],
+        "authkeywords": "Real-time | scheduling",
+        "source-id": "13675",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024036684"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0024036684?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0024036684&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0024036684&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0024036684",
+        "dc:identifier": "SCOPUS_ID:0024036684",
+        "eid": "2-s2.0-0024036684",
+        "dc:title": "Automated system for kinetic studies of luminescence",
+        "dc:creator": "Voropai E.",
+        "prism:publicationName": "Instruments and Experimental Techniques New York",
+        "prism:issn": "00204412",
+        "prism:volume": "31",
+        "prism:issueIdentifier": "1 pt 1",
+        "prism:pageRange": "68-71",
+        "prism:coverDate": "1988-01-01",
+        "prism:coverDisplayDate": "Jul",
+        "dc:description": "An automated system for single-quantum studies of the time characteristics of luminescence of a wide range of objects, including photoexcited states of atomic and molecular systems, is described. The system is controlled and data are processed by means of a modular software system that is a problem-oriented overlay for the RAFOS operating system and is designed for users who are not professional programmers.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60046660",
+            "afid": "60046660",
+            "affilname": "Belarusian State University",
+            "affiliation-city": "Minsk",
+            "affiliation-country": "Belarus"
+          }
+        ],
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "5"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57208810634",
+            "authid": "57208810634",
+            "authname": "Voropai E.",
+            "surname": "Voropai",
+            "given-name": "E. S.",
+            "initials": "E.S.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60046660"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6508204747",
+            "authid": "6508204747",
+            "authname": "Ermalitskii F.",
+            "surname": "Ermalitskii",
+            "given-name": "F. A.",
+            "initials": "F.A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60046660"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "3",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6603437734",
+            "authid": "6603437734",
+            "authname": "Sagaidak D.",
+            "surname": "Sagaidak",
+            "given-name": "D. I.",
+            "initials": "D.I.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60046660"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "4",
+            "author-url": "https://api.elsevier.com/content/author/author_id/7003894101",
+            "authid": "7003894101",
+            "authname": "Chernyavskii A.",
+            "surname": "Chernyavskii",
+            "given-name": "A. F.",
+            "initials": "A.F.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60046660"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "5",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6602906945",
+            "authid": "6602906945",
+            "authname": "Shifrin A.",
+            "surname": "Shifrin",
+            "given-name": "A. E.",
+            "initials": "A.E.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60046660"
+              }
+            ]
+          }
+        ],
+        "source-id": "15467",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0023863794"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0023863794?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0023863794&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0023863794&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0023863794",
+        "dc:identifier": "SCOPUS_ID:0023863794",
+        "eid": "2-s2.0-0023863794",
+        "dc:title": "SYSTEMS WITH HIDDEN SERVICING UNDER CONDITIONS OF A HEAVY LOAD. I.",
+        "dc:creator": "Afanas'Yev B.",
+        "prism:publicationName": "Soviet Journal of Computer and Systems Sciences",
+        "prism:issn": "08824002",
+        "prism:volume": "26",
+        "prism:issueIdentifier": "1",
+        "prism:pageRange": "78-86",
+        "prism:coverDate": "1988-01-01",
+        "prism:coverDisplayDate": "January 1988",
+        "dc:description": "A study is made of a queueing system consisting of a single device that receives a flow of orders, each of which leaves the system at the end of some random interval that is independent of the servicing process and that began at the instant of arrival of the order. This interval is called the lifetime of the order. The servicing device moves along a queue, allotting for each order a random time - a servicing quantum. The situation of a heavy load is investigated; that is, it is assumed that the lifetime is much greater than the duration of a service quantum and the average interval between arrivals in the system. Three types of motion of the device are examined: forward motion, from the beginning to the end of the queue, inverse motion, from the end to the beginning, and shuttle motion, from the beginning to the end of the queue and back. Limiting distributions are obtained for the number of times orders appearing in the system are serviced in a stationary regime.",
+        "citedby-count": "0",
+        "prism:aggregationType": "Journal",
+        "subtype": "ar",
+        "subtypeDescription": "Article",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6506701262",
+            "authid": "6506701262",
+            "authname": "Afanas'Yev B.",
+            "surname": "Afanas'Yev",
+            "given-name": "B. A.",
+            "initials": "B.A."
+          }
+        ],
+        "source-id": "63540",
+        "openaccess": "0",
+        "openaccessFlag": false
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0023672809"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0023672809?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0023672809&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0023672809&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0023672809",
+        "dc:identifier": "SCOPUS_ID:0023672809",
+        "eid": "2-s2.0-0023672809",
+        "dc:title": "TOWARD A DATAFLOW/VON NEUMANN HYBRID ARCHITECTURE.",
+        "dc:creator": "Iannucci R.A.",
+        "prism:publicationName": "undefined",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[0818608617, 9780818608612]"
+          }
+        ],
+        "prism:pageRange": "131-140",
+        "prism:coverDate": "1988-01-01",
+        "prism:coverDisplayDate": "1988",
+        "prism:doi": "10.1145/633625.52416",
+        "dc:description": "Dataflow architectures offer the ability to trade program-level parallelism for machine level latency. Dataflow further offers a uniform synchronization paradigm, representing one end of a spectrum wherein the unit of scheduling is a single instruction. At the opposite extreme are the von Neumann architectures which schedule on a task, or process, basis. The spectrum is examined and an architecture which is a hybrid of dataflow and von Neumann organizations is proposed. The analysis attempts to discover those features of the dataflow architecture, lacking in a von Neumann machine, which are essential for tolerating latency and synchronization costs. These features are captured in the concept of a parallel machine language which can be grafted on top of an otherwise traditional von Neumann base. In such an architecture, the units of scheduling, called scheduling quanta, are bound at compile time rather than at instruction-set design time. The parallel machine language supports this notion using a large synchronization name space. A prototypical architecture is described, and results of simulation studies are presented. A comparison is made between the MIT tagged-token dataflow machine and the subject machine which presents a model for understanding the cost of synchronization in a parallel environment.",
+        "citedby-count": "119",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60022195",
+            "afid": "60022195",
+            "affilname": "Massachusetts Institute of Technology",
+            "affiliation-city": "Cambridge",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "1"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6602591682",
+            "authid": "6602591682",
+            "authname": "Iannucci R.A.",
+            "surname": "Iannucci",
+            "given-name": "Robert A.",
+            "initials": "R.A.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60022195"
+              }
+            ]
+          }
+        ],
+        "source-id": "137439",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85034838544"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/85034838544?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=85034838544&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=85034838544&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/85034838544",
+        "dc:identifier": "SCOPUS_ID:85034838544",
+        "eid": "2-s2.0-85034838544",
+        "dc:title": "Using our resources to improve publications",
+        "dc:creator": "Claspell P.",
+        "prism:publicationName": "Proceedings ACM SIGUCCS User Services Conference",
+        "prism:isbn": [
+          {
+            "@_fa": "true",
+            "$": "[0897912411]"
+          }
+        ],
+        "prism:volume": "Part F130247",
+        "prism:pageRange": "205-209",
+        "prism:coverDate": "1987-12-01",
+        "prism:coverDisplayDate": "1 December 1987",
+        "prism:doi": "10.1145/41866.41901",
+        "dc:description": "\"We do it that way because we've ALWAYS done it that way...\" Due to the rapid advances in computer technology, many of us in Academic Computing are finding ourselves in the position of looking for ways to use this technology to improve those publications that we produce for general distribution. There are new concepts, new software packages and hardware that can now be utilized. One can't help but feel the excitement in our new-found ability to design, format, and produce a professional looking publication without depending on a professional printer. Through the use of a word processing package, a desktop publisher and a laser printer, a whole new world has opened up to us. Academic Computing publications at Ball State University include a quarterly newsletter and mini-course schedule. For the last several years, there has basically been one person in charge of these publications. Publishing the newsletter consisted of writing articles, collecting articles from other staff members, editing all articles, getting them formatted and printed by the secretary, cutting and pasting into newsletter form, and finally, sending the finished copy to the on-campus print shop. The mini-course schedule was produced in this same manner. We restructured our publication method to increase staff involvement and also, we made what seemed like almost a quantum leap to desktop publishing, computer graphics and staff production, making most of these changes between issues. Our original goals were to minimize cutting and pasting, to involve more staff and to produce a professional set of publications which would be more readable and helpful to the individual user. In so doing, we had to learn a lot of new things very quickly: new software, new hardware and - just as important - new ideas. One outcome was the many favorable comments we received from the academic community on the revised format of our mini-course schedule. We feel that our presentation is to show that it is possible to make a dramatic change in production methods, given the right attitudes of acceptance, and willingness to utilize new resources: computer, personal, and personnel. We had to overcome more than just technical changes - the greater challenge was in forming these concepts and new ideas.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60028244",
+            "afid": "60028244",
+            "affilname": "Ball State University",
+            "affiliation-city": "Muncie",
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57197801779",
+            "authid": "57197801779",
+            "authname": "Claspell P.",
+            "surname": "Claspell",
+            "given-name": "Pam",
+            "initials": "P.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60028244"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/57189883641",
+            "authid": "57189883641",
+            "authname": "Sawyer K.",
+            "surname": "Sawyer",
+            "given-name": "Kathy",
+            "initials": "K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60028244"
+              }
+            ]
+          }
+        ],
+        "source-id": "30306",
+        "openaccess": "1",
+        "openaccessFlag": true,
+        "freetoread": {
+          "value": [
+            {
+              "$": "all"
+            },
+            {
+              "$": "publisherfree2read"
+            }
+          ]
+        },
+        "freetoreadLabel": {
+          "value": [
+            {
+              "$": "All Open Access"
+            },
+            {
+              "$": "Bronze"
+            }
+          ]
+        }
+      },
+      {
+        "@_fa": "true",
+        "link": [
+          {
+            "@_fa": "true",
+            "@ref": "self",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0023587375"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "author-affiliation",
+            "@href": "https://api.elsevier.com/content/abstract/scopus_id/0023587375?field=author,affiliation"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus",
+            "@href": "https://www.scopus.com/inward/record.uri?partnerID=HzOxMe3b&scp=0023587375&origin=inward"
+          },
+          {
+            "@_fa": "true",
+            "@ref": "scopus-citedby",
+            "@href": "https://www.scopus.com/inward/citedby.uri?partnerID=HzOxMe3b&scp=0023587375&origin=inward"
+          }
+        ],
+        "prism:url": "https://api.elsevier.com/content/abstract/scopus_id/0023587375",
+        "dc:identifier": "SCOPUS_ID:0023587375",
+        "eid": "2-s2.0-0023587375",
+        "dc:title": "OPTIMAL QUANTUM OF A PRIORITY QUEUE.",
+        "dc:creator": "Liao Y.C.",
+        "prism:publicationName": "Proceedings of the IEEE Conference on Decision and Control",
+        "prism:issn": "07431546",
+        "prism:eIssn": "25762370",
+        "prism:pageRange": "1879-1880",
+        "prism:coverDate": "1987-01-01",
+        "prism:coverDisplayDate": "1987",
+        "prism:doi": "10.1109/cdc.1987.272839",
+        "dc:description": "A single-server priority queuing system with a FIFO (first-in, first-out) high-priority queue (HPQ) and a round-robin low-priority queue (LPQ) is considered. Such systems are encountered in data communication systems with high-priority command packets and low-priority data packets. The authors analyze this system with general service time at the HPQ and exponential service time at the LPQ. Response time expressions are presented for the two types of packets. Those expressions are used to find the optimal quantum at the LPQ for a given threshold response time for the command packets.",
+        "citedby-count": "0",
+        "affiliation": [
+          {
+            "@_fa": "true",
+            "affiliation-url": "https://api.elsevier.com/content/affiliation/affiliation_id/60018189",
+            "afid": "60018189",
+            "affilname": "Parametric Technology Corporation",
+            "affiliation-city": null,
+            "affiliation-country": "United States"
+          }
+        ],
+        "prism:aggregationType": "Conference Proceeding",
+        "subtype": "cp",
+        "subtypeDescription": "Conference Paper",
+        "author-count": {
+          "@limit": "100",
+          "$": "2"
+        },
+        "author": [
+          {
+            "@_fa": "true",
+            "@seq": "1",
+            "author-url": "https://api.elsevier.com/content/author/author_id/58377585100",
+            "authid": "58377585100",
+            "authname": "Liao Y.C.",
+            "surname": "Liao",
+            "given-name": "Yu Chung",
+            "initials": "Y.C.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60018189"
+              }
+            ]
+          },
+          {
+            "@_fa": "true",
+            "@seq": "2",
+            "author-url": "https://api.elsevier.com/content/author/author_id/6701537690",
+            "authid": "6701537690",
+            "authname": "Raghuraman M.K.",
+            "surname": "Raghuraman",
+            "given-name": "Melur K.",
+            "initials": "M.K.",
+            "afid": [
+              {
+                "@_fa": "true",
+                "$": "60018189"
+              }
+            ]
+          }
+        ],
+        "source-id": "87424",
+        "openaccess": "0",
+        "openaccessFlag": false
+      }
+    ]
+  }
+}

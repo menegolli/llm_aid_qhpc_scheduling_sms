@@ -1,0 +1,824 @@
+{
+  "query_file": "iterations/002/arxiv.txt",
+  "query": "((ti:QPU OR abs:QPU OR ti:QPUs OR abs:QPUs OR ti:NISQ OR abs:NISQ OR ti:\"quantum classical\" OR abs:\"quantum classical\" OR ti:\"quantum-classical\" OR abs:\"quantum-classical\" OR ti:\"classical quantum\" OR abs:\"classical quantum\" OR ti:\"classical-quantum\" OR abs:\"classical-quantum\" OR ti:\"quantum HPC\" OR abs:\"quantum HPC\" OR ti:\"quantum-HPC\" OR abs:\"quantum-HPC\" OR ti:\"HPC quantum\" OR abs:\"HPC quantum\" OR ti:\"HPC-quantum\" OR abs:\"HPC-quantum\") OR ((ti:quantum OR abs:quantum) AND (ti:computer OR abs:computer OR ti:computers OR abs:computers OR ti:computing OR abs:computing OR ti:computation OR abs:computation OR ti:processor OR abs:processor OR ti:processors OR abs:processors OR ti:accelerator OR abs:accelerator OR ti:accelerators OR abs:accelerators OR ti:hardware OR abs:hardware OR ti:device OR abs:device OR ti:devices OR abs:devices OR ti:circuit OR abs:circuit OR ti:circuits OR abs:circuits OR ti:program OR abs:program OR ti:programs OR abs:programs OR ti:workload OR abs:workload OR ti:workloads OR abs:workloads OR ti:workflow OR abs:workflow OR ti:workflows OR abs:workflows OR ti:job OR abs:job OR ti:jobs OR abs:jobs OR ti:task OR abs:task OR ti:tasks OR abs:tasks OR ti:backend OR abs:backend OR ti:backends OR abs:backends OR ti:\"back end\" OR abs:\"back end\" OR ti:\"back-end\" OR abs:\"back-end\" OR ti:provider OR abs:provider OR ti:providers OR abs:providers OR ti:middleware OR abs:middleware OR ti:runtime OR abs:runtime OR ti:cloud OR abs:cloud OR ti:HPC OR abs:HPC OR ti:service OR abs:service OR ti:services OR abs:services))) AND ((ti:schedule OR abs:schedule OR ti:schedules OR abs:schedules OR ti:scheduled OR abs:scheduled OR ti:scheduling OR abs:scheduling OR ti:scheduler OR abs:scheduler OR ti:schedulers OR abs:schedulers OR ti:\"co-scheduling\" OR abs:\"co-scheduling\" OR ti:coscheduling OR abs:coscheduling OR ti:orchestrate OR abs:orchestrate OR ti:orchestrates OR abs:orchestrates OR ti:orchestrated OR abs:orchestrated OR ti:orchestrating OR abs:orchestrating OR ti:orchestration OR abs:orchestration OR ti:orchestrator OR abs:orchestrator OR ti:orchestrators OR abs:orchestrators OR ti:queue OR abs:queue OR ti:queues OR abs:queues OR ti:queued OR abs:queued OR ti:queuing OR abs:queuing OR ti:queueing OR abs:queueing OR ti:\"execution plan\" OR abs:\"execution plan\" OR ti:\"execution plans\" OR abs:\"execution plans\" OR ti:\"execution planning\" OR abs:\"execution planning\" OR ti:\"job submission\" OR abs:\"job submission\" OR ti:\"job submissions\" OR abs:\"job submissions\" OR ti:\"admission control\" OR abs:\"admission control\" OR ti:\"load balancing\" OR abs:\"load balancing\" OR ti:\"co execution\" OR abs:\"co execution\" OR ti:\"co-execution\" OR abs:\"co-execution\" OR ti:coexecution OR abs:coexecution OR ti:multiprogramming OR abs:multiprogramming OR ti:\"multi-programming\" OR abs:\"multi-programming\" OR ti:\"time sharing\" OR abs:\"time sharing\" OR ti:\"time-sharing\" OR abs:\"time-sharing\" OR ti:timesharing OR abs:timesharing OR ti:\"resource broker\" OR abs:\"resource broker\" OR ti:\"resource brokers\" OR abs:\"resource brokers\" OR ti:\"resource brokering\" OR abs:\"resource brokering\" OR ti:\"resource brokerage\" OR abs:\"resource brokerage\") OR (((ti:job OR ti:jobs OR ti:task OR ti:tasks OR ti:workload OR ti:workloads OR ti:workflow OR ti:workflows OR ti:circuit OR ti:circuits OR ti:resource OR ti:resources OR ti:program OR ti:programs OR ti:QPU OR ti:QPUs OR ti:\"quantum processor\" OR ti:\"quantum processors\" OR ti:\"time slot\" OR ti:\"time slots\" OR ti:timeslot OR ti:timeslots OR ti:subcircuit OR ti:subcircuits OR ti:kernel OR ti:kernels) AND (ti:manage OR ti:manages OR ti:managed OR ti:managing OR ti:management OR ti:manager OR ti:allocate OR ti:allocates OR ti:allocated OR ti:allocating OR ti:allocation OR ti:allocator OR ti:coallocation OR ti:\"co-allocation\" OR ti:reservation OR ti:reservations OR ti:reserve OR ti:reserved OR ti:reserving OR ti:dispatch OR ti:dispatched OR ti:dispatching OR ti:dispatcher OR ti:batch OR ti:batches OR ti:batched OR ti:batching OR ti:placement OR ti:offload OR ti:offloaded OR ti:offloading OR ti:\"distributed execution\")) OR ((abs:job OR abs:jobs OR abs:task OR abs:tasks OR abs:workload OR abs:workloads OR abs:workflow OR abs:workflows OR abs:circuit OR abs:circuits OR abs:resource OR abs:resources OR abs:program OR abs:programs OR abs:QPU OR abs:QPUs OR abs:\"quantum processor\" OR abs:\"quantum processors\" OR abs:\"time slot\" OR abs:\"time slots\" OR abs:timeslot OR abs:timeslots OR abs:subcircuit OR abs:subcircuits OR abs:kernel OR abs:kernels) AND (abs:manage OR abs:manages OR abs:managed OR abs:managing OR abs:management OR abs:manager OR abs:allocate OR abs:allocates OR abs:allocated OR abs:allocating OR abs:allocation OR abs:allocator OR abs:coallocation OR abs:\"co-allocation\" OR abs:reservation OR abs:reservations OR abs:reserve OR abs:reserved OR abs:reserving OR abs:dispatch OR abs:dispatched OR abs:dispatching OR abs:dispatcher OR abs:batch OR abs:batches OR abs:batched OR abs:batching OR abs:placement OR abs:offload OR abs:offloaded OR abs:offloading OR abs:\"distributed execution\"))) OR (((ti:backend OR ti:backends OR ti:\"back end\" OR ti:\"back ends\" OR ti:\"back-end\" OR ti:\"back-ends\" OR ti:provider OR ti:providers OR ti:QPU OR ti:QPUs OR ti:\"quantum processor\" OR ti:\"quantum processors\" OR ti:\"quantum processing unit\" OR ti:\"quantum processing units\" OR ti:\"quantum device\" OR ti:\"quantum devices\" OR ti:\"quantum computer\" OR ti:\"quantum computers\") AND (ti:select OR ti:selects OR ti:selected OR ti:selecting OR ti:selection OR ti:choose OR ti:chooses OR ti:choosing OR ti:choice OR ti:chosen OR ti:assign OR ti:assigns OR ti:assigned OR ti:assigning OR ti:assignment OR ti:rank OR ti:ranks OR ti:ranked OR ti:ranking)) OR ((abs:backend OR abs:backends OR abs:\"back end\" OR abs:\"back ends\" OR abs:\"back-end\" OR abs:\"back-ends\" OR abs:provider OR abs:providers OR abs:QPU OR abs:QPUs OR abs:\"quantum processor\" OR abs:\"quantum processors\" OR abs:\"quantum processing unit\" OR abs:\"quantum processing units\" OR abs:\"quantum device\" OR abs:\"quantum devices\" OR abs:\"quantum computer\" OR abs:\"quantum computers\") AND (abs:select OR abs:selects OR abs:selected OR abs:selecting OR abs:selection OR abs:choose OR abs:chooses OR abs:choosing OR abs:choice OR abs:chosen OR abs:assign OR abs:assigns OR abs:assigned OR abs:assigning OR abs:assignment OR abs:rank OR abs:ranks OR abs:ranked OR abs:ranking))))",
+  "endpoint": "https://export.arxiv.org/api/query",
+  "started_at": "2026-12-01T14:52:31.317717+00:00",
+  "start": 0,
+  "max_results_requested": 0,
+  "page_size": 100,
+  "sort_by": "submittedDate",
+  "sort_order": "ascending",
+  "pages": [
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 0,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_000900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_001900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 1900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_002900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 2900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_003900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 3900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_004900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 4900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_005900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 5900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_006900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 6900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_007900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 7900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_008900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 8900,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009000_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9000,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009100_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9100,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009200_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9200,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009300_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9300,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009400_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9400,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009500_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9500,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009600_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9600,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009700_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9700,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009800_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9800,
+      "max_results": 100,
+      "entries": 100
+    },
+    {
+      "file": "iterations/002/results/attempt-01/arxiv/raw/arxiv_009900_000100.xml",
+      "method": "POST",
+      "url": "https://export.arxiv.org/api/query",
+      "start": 9900,
+      "max_results": 100,
+      "entries": 100
+    }
+  ],
+  "query_sha256": "ecb12ebd2d9c8747a9737e8efc75728bec67d804e572d1fdc7b32737e138b016",
+  "collector_sha256": "c366179a0d6680e43aa9e27097f79e7c824fe1933649ffdcf0437577e16c8daf",
+  "started_at_vienna": "2026-12-01T15:52:31.317717+01:00",
+  "status": "failed",
+  "complete": false,
+  "records_fetched": 10000,
+  "total_results_reported": 10836,
+  "unique_records": 10000,
+  "error_type": "SystemExit",
+  "finished_at": "2026-12-01T15:01:35.202361+00:00",
+  "finished_at_vienna": "2026-12-01T16:01:35.202361+01:00"
+}

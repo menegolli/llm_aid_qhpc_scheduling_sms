@@ -1,0 +1,20 @@
+% Requires booktabs, tabularx, and a Y column type defined in the document preamble.
+\begin{table*}[t]
+\caption{Candidate research questions and their intended interpretation.}
+\label{tab:candidate-rqs}
+\centering
+\footnotesize
+\begin{tabularx}{\textwidth}{@{}p{0.06\textwidth}p{0.36\textwidth}Yp{0.24\textwidth}@{}}
+\toprule
+ID & Candidate research question & Purpose and boundary & Principal extraction dimensions \\
+\midrule
+RQ1 & How has research on scheduling quantum and quantum--classical workloads developed? & Maps the publication landscape rather than the technical merit of individual approaches. & Year, venue, publication type, affiliation, research type. \\
+RQ2 & At which system levels are scheduling decisions made, and which objects and decisions are scheduled? & Distinguishes circuit, runtime, OS, workflow, infrastructure, cloud, and distributed levels; records what the scheduler controls. & Scheduling level, schedulable object, decision type, horizon, authority. \\
+RQ3 & Which workload, resource, and system-state abstractions, limitations, constraints, and objectives characterize quantum scheduling? & Examines the information and assumptions used to formulate a scheduling problem; separates environmental limitations, formal constraints, and objectives. & Workload/resource model, dependencies, demand, queue and calibration state, compatibility, QoS/QoR, cost, fairness, utilization. \\
+RQ4 & Which scheduling algorithms, policies, and integration mechanisms have been proposed? & Classifies algorithms and system mechanisms without conflating a conceptual architecture, a policy, and an implemented scheduler. & Heuristic/\allowbreak optimization/\allowbreak learning method, queue policy, backend selection, batching, co-scheduling, malleability, interfaces, adaptivity. \\
+RQ5 & How are quantum scheduling approaches evaluated, and how mature is the available evidence? & Distinguishes conceptual proposals from simulation, prototypes, operational systems, and real-QPU evidence. & Evaluation type, platform, workload, scale, baseline, metrics, hardware, artifacts. \\
+RQ6 & Which limitations, evidence gaps, and research opportunities remain? & Separates limitations reported by primary studies from gaps inferred through the systematic map. & Reported limitations, missing map combinations, absent evaluations, open challenges, inference provenance. \\
+RQ7 & How do the structures of quantum and quantum-classical algorithms determine their scheduling requirements and the benefits achievable through scheduling? & Relates application-level execution patterns to scheduling opportunities, examining when orchestration, co-scheduling, batching, parallelization, or backend selection can improve latency, throughput, resource efficiency, cost, or solution quality. & Algorithm/application class, hybrid-loop topology, quantum--classical interaction frequency, task granularity, parallelism, dependencies, latency sensitivity, resource coupling, backend affinity, scheduling mechanism, expected or demonstrated benefit. \\
+\bottomrule
+\end{tabularx}
+\end{table*}
